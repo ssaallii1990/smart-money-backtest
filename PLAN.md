@@ -1,0 +1,48 @@
+# Plan
+
+## Goal
+
+Find out, on five years of history, whether following UK small-cap fund managers' public picks with fixed £1k bets beats the market after costs. Only go live if it does.
+
+## Stages
+
+### Stage 0: Set-up ✅
+- Public repository, folder structure, extraction prompt, ingest script, rules.
+
+### Stage 1: Pilot (about 10–20 episodes)
+- Source: Vox Markets *The Exchange* with Christopher and Nick Mills (Harwood Capital), oldest episode first.
+- Run the NotebookLM prompt, save each batch in `data/raw/`, ingest it.
+- Check that dates, speakers and quotes come through cleanly. Fix the prompt if not.
+- **Done when:** one full batch is ingested with no rejected rows, and 5 random rows have been checked against the audio or transcript.
+
+### Stage 2: Load the history (2021 to today)
+- Add the other managers in turn: Rockwood Strategic (Richard Staveley), Premier Miton (Gervais Williams), Oberon and others.
+- Add *2 P's on a Pod* (Paul Scott and Paul Hill) as the commentator control group.
+- **Done when:** every available episode for each source is ingested and logged.
+
+### Stage 3: Verify the picks
+- Filter to picks that qualify under [`RULES.md`](RULES.md).
+- For each, confirm against company announcements: the stake, and what happened next (takeover and price, delisting, administration, fundraises).
+- Fix misheard names (for example "Palmania" is Parmenion, "Facilitus" is Facilisgroup).
+
+### Stage 4: Prices
+- Get daily closing prices for every qualifying pick and for the AIM All-Share index.
+- Record takeover cash prices and delisting outcomes by hand where price sites have dropped the company.
+
+### Stage 5: Score
+- Run the backtest script exactly as `RULES.md` describes.
+- Report per manager, per group (managers vs commentators), and overall.
+- Run the robustness checks: without the single best pick, median as well as average, by year.
+
+### Stage 6: Decision
+- **Pass:** start live with real £1k bets, recorded in `private/` (not in this public repository), and keep scoring every month.
+- **Fail:** stop, and write up what we learned.
+
+## Known risks
+- **Hindsight:** NotebookLM must use only what was said on the episode date. Every row carries its episode date.
+- **Survivorship:** shares that were taken over or went bust must stay in the test.
+- **Extraction errors:** misheard names and invented numbers. Every pick is checked against announcements before it counts.
+- **Small sample:** the result needs at least 50 qualifying bets before it means much.
+
+## Status
+- Stage 0 complete. Next: Stage 1 pilot. Waiting for the first CSV batch.

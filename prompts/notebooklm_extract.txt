@@ -1,0 +1,14 @@
+Output ONLY CSV, no commentary. One row per company per episode per record type.
+Headers exactly:
+record_type,company,ticker,episode_title,episode_date,speaker,speaker_role,owns_it,action,view,trigger,trigger_timing,price_or_valuation,risks,top_pick,exact_quote
+
+record_type = MENTION, SELL, EVENT, BEAR, or RULE
+episode_date = the date the episode was published, as YYYY-MM-DD (write "not stated" if unknown)
+speaker_role = manager or commentator
+owns_it = yes / no / not stated
+action = buy / add / hold / trim / sell / avoid / watch
+view = bullish / bearish / mixed
+top_pick = yes / no
+Put every field in double quotes. Use "not stated" when not said.
+Use ONLY what is said in the sources, as of the episode date. No outside information, no hindsight.
+Stop after 40 rows and write CONTINUE on the last line if there are more.
