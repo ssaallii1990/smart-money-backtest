@@ -17,8 +17,9 @@ Find out, on five years of history, whether following UK small-cap fund managers
 - **Done when:** one full batch is ingested with no rejected rows, and 5 random rows have been checked against the audio or transcript.
 
 ### Stage 2: Load the history (2021 to today)
-- Add the other managers in turn: Rockwood Strategic (Richard Staveley), Premier Miton (Gervais Williams), Oberon and others.
-- Add *2 P's on a Pod* (Paul Scott and Paul Hill) as the commentator control group.
+- **First, all fund manager interviews** (the main test), one manager at a time: Harwood Capital, Rockwood Strategic (Richard Staveley), Premier Miton (Gervais Williams), Oberon and others.
+- **Then *2 P's on a Pod*** (Paul Scott and Paul Hill, weekly) as the commentator control group. It has many more episodes, so it comes last; if time is short, a sample of every fourth episode is enough for the comparison.
+- Use the same `source` name every time, for example "Vox Markets - The Exchange", "Rockwood presentations", "2 P's on a Pod", so status counts stay accurate.
 - **Done when:** every available episode for each source is ingested and logged.
 
 ### Stage 3: Verify the picks
