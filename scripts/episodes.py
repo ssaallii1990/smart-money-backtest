@@ -43,19 +43,21 @@ def save(episodes: list[dict]) -> None:
 
 def add(path: Path) -> None:
     episodes = load()
-    known = {e["episode_title"].strip().lower() for e in episodes}
+    # The same show title repeats across episodes, so an episode is title + date.
+    known = {(e["episode_title"].strip().lower(), e["episode_date"].strip()) for e in episodes}
     lines = [l for l in path.read_text(encoding="utf-8-sig").splitlines()
              if l.strip() and not l.strip().startswith("```")]
     new = 0
     for row in csv.DictReader(lines):
         title = (row.get("episode_title") or "").strip()
-        if not title or title.lower() in known:
+        date = (row.get("episode_date") or "not stated").strip()
+        if not title or (title.lower(), date) in known:
             continue
-        known.add(title.lower())
+        known.add((title.lower(), date))
         episodes.append({
             "source": (row.get("source") or "not stated").strip(),
             "episode_title": title,
-            "episode_date": (row.get("episode_date") or "not stated").strip(),
+            "episode_date": date,
             "url": (row.get("url") or "not stated").strip(),
             "status": "listed", "batch_id": "", "rows": "0", "notes": "",
         })

@@ -95,31 +95,37 @@ def read_batch(path: Path) -> list[dict]:
 def update_episodes(added: list[dict], batch: str) -> None:
     """Mark every episode in this batch as ingested in data/episodes.csv.
 
-    Episodes already listed (matched on title, case-insensitive) are updated;
-    new ones are added with source "not stated" for a person to fill in.
+    Episodes already tracked are updated; new ones are added with source
+    "not stated" for a person to fill in. The same show title repeats across episodes, so episodes match on title
+    and date; an undated tracked episode is matched on title only if unique.
     """
     with EPISODES.open(newline="", encoding="utf-8") as f:
         episodes = list(csv.DictReader(f))
-    index = {e["episode_title"].strip().lower(): e for e in episodes}
-    counts: dict[str, int] = {}
-    dates: dict[str, str] = {}
+    def find(title: str, date: str) -> dict | None:
+        t = title.strip().lower()
+        for e in episodes:  # exact title + date
+            if e["episode_title"].strip().lower() == t and e["episode_date"] == date:
+                return e
+        undated = [e for e in episodes if e["episode_title"].strip().lower() == t
+                   and e["episode_date"] in ("", "not stated")]
+        return undated[0] if len(undated) == 1 else None
+
+    counts: dict[tuple, int] = {}
     for row in added:
-        t = row["episode_title"]
-        counts[t] = counts.get(t, 0) + 1
-        dates.setdefault(t, row["episode_date"])
-    for title, n in counts.items():
-        ep = index.get(title.strip().lower())
+        k = (row["episode_title"], row["episode_date"])
+        counts[k] = counts.get(k, 0) + 1
+    for (title, date), n in counts.items():
+        ep = find(title, date)
         if ep is None:
             ep = {"source": "not stated", "episode_title": title,
-                  "episode_date": dates[title], "url": "not stated",
+                  "episode_date": date, "url": "not stated",
                   "status": "", "batch_id": "", "rows": "0", "notes": ""}
             episodes.append(ep)
-            index[title.strip().lower()] = ep
         ep["status"] = "ingested"
         ep["batch_id"] = ";".join(filter(None, {*ep["batch_id"].split(";"), batch}))
         ep["rows"] = str(int(ep["rows"] or 0) + n)
         if ep["episode_date"] in ("", "not stated"):
-            ep["episode_date"] = dates[title]
+            ep["episode_date"] = date
     episodes.sort(key=lambda e: (e["source"], e["episode_date"], e["episode_title"]))
     with EPISODES.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=EPISODE_FIELDS, quoting=csv.QUOTE_ALL)
