@@ -21,6 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MASTER = ROOT / "data" / "mentions.csv"
 LOG = ROOT / "LOG.md"
+EPISODES = ROOT / "data" / "episodes.csv"
+EPISODE_FIELDS = ["source", "episode_title", "episode_date", "url",
+                  "status", "batch_id", "rows", "notes"]
 
 FIELDS = [
     "record_type", "company", "ticker", "episode_title", "episode_date",
@@ -89,6 +92,41 @@ def read_batch(path: Path) -> list[dict]:
     return list(reader)
 
 
+def update_episodes(added: list[dict], batch: str) -> None:
+    """Mark every episode in this batch as ingested in data/episodes.csv.
+
+    Episodes already listed (matched on title, case-insensitive) are updated;
+    new ones are added with source "not stated" for a person to fill in.
+    """
+    with EPISODES.open(newline="", encoding="utf-8") as f:
+        episodes = list(csv.DictReader(f))
+    index = {e["episode_title"].strip().lower(): e for e in episodes}
+    counts: dict[str, int] = {}
+    dates: dict[str, str] = {}
+    for row in added:
+        t = row["episode_title"]
+        counts[t] = counts.get(t, 0) + 1
+        dates.setdefault(t, row["episode_date"])
+    for title, n in counts.items():
+        ep = index.get(title.strip().lower())
+        if ep is None:
+            ep = {"source": "not stated", "episode_title": title,
+                  "episode_date": dates[title], "url": "not stated",
+                  "status": "", "batch_id": "", "rows": "0", "notes": ""}
+            episodes.append(ep)
+            index[title.strip().lower()] = ep
+        ep["status"] = "ingested"
+        ep["batch_id"] = ";".join(filter(None, {*ep["batch_id"].split(";"), batch}))
+        ep["rows"] = str(int(ep["rows"] or 0) + n)
+        if ep["episode_date"] in ("", "not stated"):
+            ep["episode_date"] = dates[title]
+    episodes.sort(key=lambda e: (e["source"], e["episode_date"], e["episode_title"]))
+    with EPISODES.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=EPISODE_FIELDS, quoting=csv.QUOTE_ALL)
+        w.writeheader()
+        w.writerows(episodes)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("batch_file", type=Path)
@@ -128,6 +166,7 @@ def main() -> None:
     with MASTER.open("a", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=MASTER_FIELDS, quoting=csv.QUOTE_ALL)
         w.writerows(added)
+    update_episodes(added, args.batch)
     with LOG.open("a", encoding="utf-8") as f:
         rel = args.batch_file.resolve().relative_to(ROOT) if args.batch_file.resolve().is_relative_to(ROOT) else args.batch_file
         f.write(f"| {dt.date.today()} | {args.batch} | `{rel}` | {len(received)} | "

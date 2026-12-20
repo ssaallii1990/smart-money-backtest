@@ -11,7 +11,8 @@ Find out, on five years of history, whether following UK small-cap fund managers
 
 ### Stage 1: Pilot (about 10–20 episodes)
 - Source: Vox Markets *The Exchange* with Christopher and Nick Mills (Harwood Capital), oldest episode first.
-- Run the NotebookLM prompt, save each batch in `data/raw/`, ingest it.
+- First, run `prompts/notebooklm_list_sources.txt` so every episode is registered in `data/episodes.csv` as "listed".
+- Then run `prompts/notebooklm_extract.txt`, save each batch in `data/raw/`, ingest it. Each episode moves to "ingested".
 - Check that dates, speakers and quotes come through cleanly. Fix the prompt if not.
 - **Done when:** one full batch is ingested with no rejected rows, and 5 random rows have been checked against the audio or transcript.
 
@@ -45,4 +46,5 @@ Find out, on five years of history, whether following UK small-cap fund managers
 - **Small sample:** the result needs at least 50 qualifying bets before it means much.
 
 ## Status
-- Stage 0 complete. Next: Stage 1 pilot. Waiting for the first CSV batch.
+- Stage 0 complete, including episode tracking (`data/episodes.csv`, `scripts/episodes.py`).
+- Next: Stage 1 pilot. Waiting for the Harwood source list, then the first CSV batch.

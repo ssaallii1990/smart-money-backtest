@@ -1,0 +1,8 @@
+Output ONLY CSV, no commentary. One row per source in this notebook.
+Headers exactly:
+source,episode_title,episode_date,url
+
+source = the show or channel (for example "Vox Markets - The Exchange" or "2 P's on a Pod")
+episode_date = the date the episode was published, as YYYY-MM-DD (write "not stated" if unknown)
+url = the source link if available, otherwise "not stated"
+Put every field in double quotes. List every source, oldest first.

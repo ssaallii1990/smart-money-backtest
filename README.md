@@ -29,6 +29,8 @@ The "2 P's on a Pod" commentators (Paul Scott and Paul Hill) are tracked as a se
 | [`RULES.md`](RULES.md) | Backtest rules, fixed in advance |
 | [`LOG.md`](LOG.md) | Every batch added, with row counts |
 | `data/mentions.csv` | Master table of every mention |
+| `data/episodes.csv` | Every episode we know about and its status: listed, ingested, verified or skipped |
+| [`CLAUDE.md`](CLAUDE.md) | Step-by-step workflow for adding batches |
 | `data/raw/` | Each pasted batch, exactly as received |
 | `prompts/` | The NotebookLM extraction prompt |
 | `scripts/` | Python scripts (ingest now; backtest later) |
@@ -37,7 +39,9 @@ The "2 P's on a Pod" commentators (Paul Scott and Paul Hill) are tracked as a se
 ## Run it
 
 ```bash
-python3 scripts/ingest.py data/raw/<batch-file>.csv --batch <batch-id>
+python3 scripts/episodes.py add data/raw/sources-<source>.csv        # register episodes
+python3 scripts/ingest.py data/raw/<batch-file>.csv --batch <batch-id>  # add a batch
+python3 scripts/episodes.py status                                    # what's done, what's next
 ```
 
 Requires Python 3.10 or later; the ingest script uses only the standard library.
