@@ -14,5 +14,7 @@ for f in data/rns/months_done.txt data/rns/months_done_directors.txt; do touch "
 git add data/rns/holdings.csv data/rns/directors.csv data/rns/bids.csv data/rns/bid_targets.csv \
         results/signals-"$today".csv results/takeover-study.md results/takeover-watch.csv
 git -c user.name="$(git config user.name || echo Claude)" -c user.email="$(git config user.email || echo noreply@anthropic.com)" \
-    commit -q -m "Nightly run $today" || echo "nothing new"
+    commit -q -m "Nightly run $today
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || echo "nothing new"
 for i in 1 2 3 4; do git -c push.negotiate=true push -q origin main && echo pushed && break; git pull -q --rebase origin main; sleep $((2**i)); done
