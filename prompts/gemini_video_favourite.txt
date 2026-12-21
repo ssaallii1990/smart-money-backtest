@@ -1,6 +1,2 @@
-From this video only: at the end the host asks each guest for their favourite stock. Give me each guest's favourite pick(s).
-Output ONLY CSV, every field in double quotes, no commentary. Headers:
-record_type,company,ticker,episode_title,episode_date,speaker,speaker_role,owns_it,action,view,trigger,trigger_timing,price_or_valuation,risks,top_pick,exact_quote
-record_type = "MENTION". top_pick = "yes". episode_title = the video title. episode_date = upload date YYYY-MM-DD.
-speaker_role = manager or commentator. owns_it = yes/no/not stated. action = buy/add/hold/watch. view = bullish/mixed.
-exact_quote = timestamp plus the words they say, e.g. "[1:21:05] ...". Write "not stated" for anything not said in the video. Do not guess.
+Who is the guest in this video? At the end, what did they say was their favourite stock or stocks? Please quote their exact words with the timestamp, and tell me if they said they own the shares.
+(Then copy the "Streamed live on ..." line under the video and paste both to Claude.)
