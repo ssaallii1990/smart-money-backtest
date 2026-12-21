@@ -1,0 +1,88 @@
+"""Read "Holding(s) in Company" notices (TR-1) from the FCA National Storage Mechanism.
+
+Usage: python3 scripts/rns_holdings.py 2026-12-14 2026-12-21
+Writes/updates data/rns/holdings.csv (one row per notice). Raw text is cached in
+data/rns/cache/ (git-ignored) so re-runs don't download again.
+Columns: published, issuer, isin, holder, shareholder, crossed_on, pct_now, pct_before, change, url
+"""
+import csv, json, re, sys, time, html, urllib.request
+from pathlib import Path
+
+R = Path(__file__).resolve().parent.parent
+OUT = R / "data" / "rns" / "holdings.csv"
+CACHE = R / "data" / "rns" / "cache"
+API = "https://api.data.fca.org.uk/search?index=nsm-search"
+ART = "https://data.fca.org.uk/artefacts/"
+FIELDS = ["published", "issuer", "isin", "holder", "shareholder", "crossed_on", "pct_now", "pct_before", "change", "url"]
+HEAD = {"Content-Type": "application/json", "User-Agent": "smart-money-backtest research script"}
+
+def search(day_from, day_to, type_code="HOL"):
+    out, start = [], 0
+    while True:
+        body = {"from": start, "size": 100, "sortorder": "asc", "sort": "publication_date",
+                "criteriaObj": {"criteria": [{"name": "latest_flag", "value": "Y"}, {"name": "type_code", "value": type_code}],
+                                "dateCriteria": [{"name": "publication_date", "value": {"from": f"{day_from}T00:00:00Z", "to": f"{day_to}T23:59:59Z"}}]}}
+        req = urllib.request.Request(API, data=json.dumps(body).encode(), headers=HEAD)
+        hits = json.load(urllib.request.urlopen(req, timeout=60))["hits"]
+        out += [h["_source"] for h in hits["hits"]]
+        start += 100
+        if start >= hits["total"]["value"] or not hits["hits"]:
+            return out
+
+def text_of(link):
+    f = CACHE / (link.replace("/", "_"))
+    if f.exists():
+        return f.read_text(encoding="utf-8")
+    req = urllib.request.Request(ART + link, headers=HEAD)
+    t = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+    t = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", t, flags=re.S)
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    f.write_text(t, encoding="utf-8"); time.sleep(0.3)
+    return t
+
+def grab(pat, t):
+    m = re.search(pat, t, re.I | re.S)
+    return m.group(1).strip(" :") if m else ""
+
+def parse(t):
+    num = r"(\d{1,3}(?:\.\d+)?)"
+    city = r"\s*(?:City (?:and country )?of registered office|Country of registered office|4\.)"
+    holder = grab(r"3\. Details of person subject to the notification obligation\s*\w*\s*Name\s*:?\s*(.*?)" + city, t)
+    share = grab(r"4\. (?:Full name of shareholder\(s\)|Details of the shareholder).*?Name\s*:?\s*(.*?)" + city, t)
+    isin = grab(r"\b(GB[0-9A-Z]{10}|JE[0-9A-Z]{10}|GG[0-9A-Z]{10}|IE[0-9A-Z]{10}|IM[0-9A-Z]{10}|VG[0-9A-Z]{10}|KY[0-9A-Z]{10})\b", t)
+    crossed = grab(r"5\. Date on which the threshold was crossed or reached\s*v?i*\s*:?\s*(.{6,20}?)\s*6\.", t)
+    now = grab(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*" + num, t)
+    if not now and re.search(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*Below", t, re.I):
+        now = "0"  # fell below the 3% threshold
+    before = grab(r"Position of previous notification \(if applicable\)\s*" + num, t)
+    return holder, share, isin, crossed, now, before
+
+def main(day_from, day_to):
+    CACHE.mkdir(parents=True, exist_ok=True)
+    have = {}
+    if OUT.exists() and "--reparse" not in sys.argv:
+        have = {r["url"]: r for r in csv.DictReader(OUT.open(encoding="utf-8"))}
+    docs = search(day_from, day_to)
+    new = 0
+    for d in docs:
+        url = ART + d["download_link"]
+        if url in have or not d["download_link"].endswith(".html"):
+            continue
+        try:
+            t = text_of(d["download_link"])
+        except Exception as e:
+            print("skip", url, e); continue
+        holder, share, isin, crossed, now, before = parse(t)
+        chg = f"{float(now) - float(before):+.2f}" if now and before else ""
+        have[url] = dict(published=d["publication_date"][:10], issuer=d["company"].strip(" ;"), isin=isin,
+                         holder=holder[:120], shareholder=share[:120], crossed_on=crossed, pct_now=now,
+                         pct_before=before, change=chg, url=url)
+        new += 1
+    rows = sorted(have.values(), key=lambda r: (r["published"], r["issuer"]))
+    with OUT.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, quoting=csv.QUOTE_ALL); w.writeheader(); w.writerows(rows)
+    parsed = sum(1 for r in rows if r["holder"] and r["pct_now"])
+    print(f"Found {len(docs)} notices, {new} new. File now has {len(rows)} ({parsed} fully parsed).")
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])
