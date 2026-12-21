@@ -4,3 +4,5 @@ Every batch ingested into `data/mentions.csv`. Rows are appended automatically b
 
 | Date | Batch | File | Rows received | Added | Duplicates skipped | Rejected | Total after |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | vox-exchange-01a | `data/raw/vox-exchange-01-part1-fixed.csv` | 40 | 40 | 0 | 0 | 40 |
+| 2026-12-21 | vox-exchange-01b | `data/raw/vox-exchange-01-part2-fixed.csv` | 18 | 18 | 0 | 0 | 58 |
