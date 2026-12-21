@@ -5,7 +5,7 @@ Writes/updates data/rns/holdings.csv (one row per notice). Raw text is cached in
 data/rns/cache/ (git-ignored) so re-runs don't download again.
 Columns: published, issuer, isin, holder, shareholder, crossed_on, pct_now, pct_before, change, url
 """
-import csv, json, re, sys, time, html, urllib.request
+import csv, json, re, sys, time, html, urllib.request, urllib.error
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
@@ -23,7 +23,13 @@ def search(day_from, day_to, type_code="HOL"):
                 "criteriaObj": {"criteria": [{"name": "latest_flag", "value": "Y"}, {"name": "type_code", "value": type_code}],
                                 "dateCriteria": [{"name": "publication_date", "value": {"from": f"{day_from}T00:00:00Z", "to": f"{day_to}T23:59:59Z"}}]}}
         req = urllib.request.Request(API, data=json.dumps(body).encode(), headers=HEAD)
-        hits = json.load(urllib.request.urlopen(req, timeout=60))["hits"]
+        for wait in (30, 120, 300, 600, 0):
+            try:
+                hits = json.load(urllib.request.urlopen(req, timeout=60))["hits"]; break
+            except urllib.error.HTTPError as e:
+                if e.code not in (403, 429, 503) or not wait: raise
+                print(f"FCA search refused ({e.code}), waiting {wait}s", flush=True); time.sleep(wait)
+        time.sleep(0.5)
         out += [h["_source"] for h in hits["hits"]]
         start += 100
         if start >= hits["total"]["value"] or not hits["hits"]:
