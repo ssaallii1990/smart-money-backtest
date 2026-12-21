@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .DS_Store
 data/rns/cache/
+data/lse/raw/
+data/lse/
+data/aim_companies.csv

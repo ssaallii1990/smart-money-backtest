@@ -32,7 +32,13 @@ def tickers():
     return have
 
 def lookup(isins):
-    have = tickers(); new = [i for i in isins if i and i not in have]
+    have = tickers()
+    lse = R / "data" / "lse" / "shares.csv"  # official tickers first (scripts/lse_lists.py)
+    if lse.exists():
+        for s in csv.DictReader(lse.open(encoding="utf-8")):
+            if s["isin"] in isins and not have.get(s["isin"]):
+                have[s["isin"]] = s["tidm"].rstrip(".") + ".L"
+    new = [i for i in isins if i and i not in have]
     for n, i in enumerate(new):
         sym = ""
         try:
