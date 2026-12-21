@@ -1,0 +1,98 @@
+"""Would buying the takeover-pattern companies have made money? (Not just: did a bid come?)
+
+Usage: python3 scripts/takeover_returns.py [--from 2022-06-30] [--to 2023-09-30]
+At each quarter-end T, put £1,000 into every AIM company in a group (patterns from
+takeover_study.py, using only notices up to T) and hold 12 months; 3% cost in and out.
+Price: Yahoo adjusted close when Yahoo still lists the share. Otherwise (taken over, delisted,
+bust) the change in company value from the LSE monthly lists, up to the month it left the
+market: a company bought out at 40p was worth about 40p a share in its last month, a company
+that went bust was worth next to nothing. Company values stop after Dec 2024, so T must be
+before Jan 2024. Value changes also count new shares issued, which flatters a little.
+Writes results/takeover-returns.md. Personal research, not investment advice.
+"""
+import argparse, csv, datetime as dt, statistics as st, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import takeover_study as t, fair_test as ft
+
+R = Path(__file__).resolve().parent.parent
+GROUPS = {
+    "all AIM companies": lambda f: True,
+    "a master adding": lambda f: f["master adding in last year"],
+    "a master adding + worth £50m-£250m": lambda f: f["master adding in last year"] and f["worth £50m-£250m"],
+    "a master holding 10%+": lambda f: f["master with 10%+"],
+    "3+ holders of 10%+": lambda f: f["3+ holders of 10%+"],
+    "3+ holders of 10%+ + worth £50m-£250m": lambda f: f["3+ holders of 10%+"] and f["worth £50m-£250m"],
+    "holder with 25%+": lambda f: f["holder with 25%+"],
+}
+
+def add_months(month, n):
+    y, m = int(month[:4]), int(month[5:7]) + n
+    return f"{y + (m - 1) // 12}-{(m - 1) % 12 + 1:02d}"
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--from", dest="lo", default="2022-06-30")
+    ap.add_argument("--to", dest="hi", default="2023-09-30")
+    a = ap.parse_args()
+    ms, hold, dirs, bids, months = t.build()
+    isin_of = {}
+    for h in csv.DictReader((R / "data" / "rns" / "holdings.csv").open(encoding="utf-8")):
+        if h["isin"]:
+            isin_of.setdefault(t.norm(h["issuer"]), h["isin"])
+    sym = ft.lookup(set(isin_of.values()))
+    ft.series("^FTAI")
+    res = {g: [] for g in GROUPS}
+    for T in t.quarter_ends(a.lo, a.hi):
+        mon = T[:7]
+        end = (dt.date.fromisoformat(T) + dt.timedelta(days=365)).isoformat()
+        ix = ft.ret("^FTAI", T, 365)
+        for c, (market, cap0) in months[mon].items():
+            if market != "AIM":
+                continue
+            b = bids.get(c)
+            if b and b <= T:
+                continue
+            f = t.features(c, T, ms, hold, dirs, cap0)
+            r, how = None, ""
+            s = sym.get(isin_of.get(c, ""))
+            if s:
+                r = ft.ret(s, T, 365); how = "price"
+            if r is None and cap0:
+                last = None
+                for k in range(1, 13):
+                    mm = add_months(mon, k)
+                    if c in months.get(mm, {}) and months[mm][c][1]:
+                        last = months[mm][c][1]
+                    elif mm in months:
+                        break  # left the market: keep the last value seen
+                if last:
+                    r = last / cap0 - 1; how = "value"
+            if r is None or ix is None:
+                continue
+            bet = (1 - ft.COST) * (1 + r) * (1 - ft.COST)
+            got_bid = bool(b and T < b <= end)
+            for g, fn in GROUPS.items():
+                if fn(f):
+                    res[g].append((bet, 1 + ix, got_bid, how))
+    lines = [f"# Would buying them have made money? ({dt.date.today()})", "",
+             f"£1,000 in every AIM company in the group at each quarter-end, {a.lo} to {a.hi}, held 12 months, "
+             f"3% cost in and out. Includes companies that were later taken over or went bust.", "",
+             "| Group | Bets | Average | Median | AIM index (same days) | Beat index | Lost over half | Bid came |",
+             "|---|---|---|---|---|---|---|---|"]
+    for g, v in res.items():
+        if not v:
+            continue
+        bets = [x[0] for x in v]
+        lines.append(f"| {g} | {len(v):,} | £{st.mean(bets)*1000:,.0f} | £{st.median(bets)*1000:,.0f} | "
+                     f"£{st.mean(x[1] for x in v)*1000:,.0f} | {sum(x[0] > x[1] for x in v)/len(v):.0%} | "
+                     f"{sum(b < 0.5 for b in bets)/len(v):.0%} | {sum(x[2] for x in v)/len(v):.0%} |")
+    n_val = sum(x[3] == "value" for x in res["all AIM companies"])
+    lines += ["", f"{n_val} of {len(res['all AIM companies'])} bets used company value (no share price left). "
+              "Dividends are left out of those. The same company counts once per quarter it qualifies, so bets overlap. "
+              "Personal research, not investment advice."]
+    (R / "results" / "takeover-returns.md").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+if __name__ == "__main__":
+    main()
