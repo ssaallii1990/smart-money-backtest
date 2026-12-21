@@ -17,3 +17,11 @@ Share price total return from Yahoo Finance (dividends included where Yahoo has 
 | FTSE All-Share (price only) | +39% | +38% |
 
 *VCT figures leave out their large tax-free dividends (Yahoo's adjusted price doesn't include them), so the true return is much better than shown. Not comparable yet.
+
+## Wider screen (same day): ranking for the machine
+
+Tier A (beat FTSE All-Share over 5 or 3 years): Rockwood Strategic +92%/+31%, Fidelity Special Values +57%/+70%, Odyssean +45%/+50%, Marwyn +24%/+71%, Herald +15%/+44%, Onward Opportunities n/a/+54%.
+Tier B (beat AIM, not FTSE): Aberforth +30%/+36%, Strategic Equity Capital +26%/+18%, Rights & Issues -3%/+23%, Mills trusts.
+Tier C (dropped): Henderson Smaller -19%, Chelverton -31%, Montanaro -32%, BlackRock Smaller -34%, Crystal Amber -75%.
+Benchmarks: FTSE All-Share +39%/+38%, AIM All-Share -39%/-4% (price only).
+Tiers are stored in data/masters.csv and will be replaced by results per buy once the notice history is loaded.
