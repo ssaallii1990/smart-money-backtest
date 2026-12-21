@@ -6,7 +6,7 @@ Problems seen on first read, to check in Stage 3 (verify). Nothing in `data/ment
 - "Stellrad" is probably Stelrad Group.
 - "Sarabi Gold" is probably Serabi Gold.
 - "Knox" (Dominic Weller) is probably NIOX Group.
-- "AroCell" (quote says "Aracore") is probably Arecor Therapeutics. Needs checking.
+- "AroCell" (quote says "Aracore") is Arecor Therapeutics (AREC). CONFIRMED by Gemini check of the video, 2026-12-21.
 - "RM Group" is probably RM plc.
 - "Greenham" (Laurence Hulse, copper): company unclear. Needs checking.
 - "Rent Guarantor": confirm it is listed and the right name.
