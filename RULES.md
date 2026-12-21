@@ -9,7 +9,7 @@ A row in `data/mentions.csv` becomes a bet only if **all** of these are true:
 1. `record_type` is `MENTION`.
 2. `view` is `bullish`.
 3. `owns_it` is `yes` **or** `top_pick` is `yes`.
-4. `episode_date` is a real date (not "not stated").
+4. `episode_date` is a real date (not "not stated"). If only YouTube's "X days/weeks/months ago" is known, use the **latest** date that phrase allows (so we never buy before the tip was public), and mark it approximate. "X years ago" is too vague: those episodes need the exact date.
 5. The company was listed in London (AIM or Main Market) on that date.
 
 Every qualifying pick counts: no leaving out the embarrassing ones. If the same speaker repeats the same company within 90 days, only the first mention counts.
@@ -53,3 +53,4 @@ Commentators are reported the same way, for comparison only.
 | Date | Change | Reason |
 |---|---|---|
 | 2026-12-20 | First version | Set-up |
+| 2026-12-21 | Allow approximate dates from YouTube's "ago" labels, using the latest possible date; "years ago" still needs an exact date | The user asked; exact dates take time, and a few weeks' error matters little over a 2-year hold |

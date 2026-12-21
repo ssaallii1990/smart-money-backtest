@@ -49,5 +49,5 @@ Find out, on five years of history, whether following UK small-cap fund managers
 ## Status
 - Stage 0 complete, including episode tracking (`data/episodes.csv`, `scripts/episodes.py`).
 - Stage 1 pilot loaded: batch vox-exchange-01, 10 Vox Markets Exchange episodes (mixed managers), 58 rows. Review notes in `data/review/vox-exchange-01.md`.
-- Blocking: all 10 episodes have no publish date.
-- Next: add the dates, then load the next batch of Exchange episodes.
+- Dates: approximate (latest possible) dates set from the YouTube "ago" labels.
+- Next: load the OLDEST Exchange episodes first (2021-24), since only picks over 2 years old can be scored now. Then 2 P's on a Pod as the control.
