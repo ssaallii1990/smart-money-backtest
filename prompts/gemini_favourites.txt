@@ -1,0 +1,26 @@
+You are a research assistant. Search the web and build a list of the CURRENT favourite stocks of these UK small-cap fund managers:
+
+Christopher & Nick Mills (Harwood Capital, North Atlantic Smaller Companies), Richard Staveley (Rockwood Strategic), Gervais Williams (Premier Miton Microcap / Diverse Income Trust), Laurence Hulse (Onward Opportunities), Paul Jourdan (Amati AIM VCT), Judith MacKenzie & Nick Hawthorn (Downing Strategic Micro-Cap), Dominic Weller (Octopus AIM), Richard Penny (Oberon), Abby Glennie (Aberdeen UK Smaller Companies), James Thorne (Columbia Threadneedle), Ken Wotton (Gresham House).
+
+Use ONLY these source types, dated within the last 12 months:
+1. The fund's latest factsheet or annual/interim report (top 10 holdings)
+2. RNS "Holding(s) in Company" notices (TR-1) where the fund or manager crossed 3% or more
+3. Interviews, podcasts or articles where the manager names a stock as a favourite, top pick or a big position
+
+Output ONLY CSV, no commentary. Headers exactly:
+manager,fund,company,ticker,source_type,source_date,source_url,position,stake_pct,market_cap_gbp_m,share_price_p,why_they_like_it,exact_quote
+
+source_type = factsheet / report / rns_holding / interview
+source_date = YYYY-MM-DD of the source
+source_url = the exact link where you found it (required; if you have no link, leave the row out)
+position = top10 / top_pick / named_favourite / new_buy / added / stake_increase
+stake_pct = % of the company the fund owns (from RNS), or % of the fund it makes up (from factsheet), otherwise "not stated"
+market_cap_gbp_m and share_price_p = as stated in the source or on the source date, otherwise "not stated"
+why_they_like_it and exact_quote = only what the source says, otherwise "not stated"
+
+Rules:
+- London-listed companies only (AIM or Main Market).
+- Do not guess or fill gaps. Use "not stated" instead. Every row must have a working source_url.
+- One row per manager per company per source.
+- Put every field in double quotes. Sort by company name so overlaps between managers are easy to see.
+- Stop after 50 rows and write CONTINUE on the last line if there are more.
