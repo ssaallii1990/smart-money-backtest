@@ -65,10 +65,10 @@ def problems(row: dict) -> list[str]:
         errs.append("company is empty")
     date = row["episode_date"]
     if date != "not stated":
-        try:
-            dt.date.fromisoformat(date)
+        try:  # YYYY-MM (month only) is allowed; scoring treats it as approximate
+            dt.date.fromisoformat(date if len(date) != 7 else date + "-01")
         except ValueError:
-            errs.append(f"episode_date={date!r} is not YYYY-MM-DD")
+            errs.append(f"episode_date={date!r} is not YYYY-MM-DD or YYYY-MM")
     return errs
 
 
