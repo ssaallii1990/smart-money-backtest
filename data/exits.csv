@@ -1,0 +1,15 @@
+company,ticker,entry_price_p,entry_source,exit_price_p,exit_date,exit_source,confidence
+Augean,AUG,192.5,"Edison note, price at 30 Jun 2020 (approx)",372,2021-10-20,"Takeover by Ancala/Fiera (Eleia) 372p, completed 20 Oct 2021",entry approx
+Van Elle,VANL,31,"~30.6p late Jul 2020 news (approx)",52.3,2026-06-15,"Strabag scheme 52.3p cash, effective 15 Jun 2026",entry approx
+Fulcrum Utility Services,FCRM,30,"PCA dealings 6-7 Aug 2020 at ~29-30p",0.3,2023-10-01,"Shares ~0.3p when AIM delisting announced Aug 2023; delisted",entry approx
+ULS Technology (Smoove),ULS,66.6,"Director buys 17-18 Aug 2020 at 66.6p",54,2023-12-19,"PEXA (Digcom) scheme 54p cash, effective 19 Dec 2023",entry approx
+Kape Technologies,KAPE,187,"~187p mid-Sep 2020 (Globes); Aug close not found",290,2023-05-22,"Unikmind final offer 290p (US$3.60), 2023",entry approx
+Simec Atlantis Energy,SAE,15,"Aug 2020: placing 12p, ~18p mid 5 Aug (rough)",2,2025-06-27,"~2p mid-2025; no longer on Yahoo, status unclear",low
+Bonhill Group,BONH,11,"~10.98p late Dec 2020 (Alliance News)",10,2023-07-25,"Tender offer 10p then delisted, solvent liquidation",entry approx
+Centaur Media,CAU,31.45,"SIP purchase 21 Dec 2020 at 31.45p",48,2026-03-25,"Tender offer 48p (88% of shares), then delisted Apr 2026",entry approx
+Northbridge Industrial (Crestchic),NBI,75,"Derived from episode: £21m market cap (~28m shares); rough",401,2023-02-22,"Aggreko scheme 401p cash, Feb 2023",low
+Infrastrata (Harland & Wolff),INFA,1,"Entry irrelevant: total loss",0,2024-10-28,"Administration Sep 2024, no return to shareholders",high
+RPS Group,RPS,74,"Price cited in episode (~74p)",222,2023-01-31,"Tetra Tech offer 222p cash",entry approx
+Ted Baker,TED,117,"~117p on 8 Dec 2020 (interactive investor)",110,2022-10-24,"Authentic Brands 110p cash, completed Oct 2022",entry approx
+DX Group,DX.,24.5,"Director buy 7 Dec 2020 at 24.5p",48.5,2024-01-29,"HIG offer 47.5p cash + 1p dividend",entry approx
+FireAngel Safety Technology,FA.,16.5,"Director buys 18 Dec 2020 at 16-17p",7.4,2024-05-31,"Siterwell/ISE offer 7.4p cash",entry approx

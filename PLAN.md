@@ -50,4 +50,5 @@ Find out, on five years of history, whether following UK small-cap fund managers
 - Stage 0 complete, including episode tracking (`data/episodes.csv`, `scripts/episodes.py`).
 - Stage 1 pilot loaded: batch vox-exchange-01, 10 Vox Markets Exchange episodes (mixed managers), 58 rows. Review notes in `data/review/vox-exchange-01.md`.
 - Dates: approximate (latest possible) dates set from the YouTube "ago" labels.
+- First test run (2026-12-21) on batch vox-exchange-02 (35 bullish London picks, Aug 2020 to Jan 2021, held to today): £35,000 -> £33,743 (-4%). Same money in the AIM All-Share: £23,094. In the FTSE All-Share: £54,158. Median bet £539; 11 of 35 made money. Details in `results/test1-vox-exchange-02.csv`; 14 delisted companies use approximate entry prices (`data/exits.csv`). Too small a sample to decide.
 - Next: load the OLDEST Exchange episodes first (2021-24), since only picks over 2 years old can be scored now. Then 2 P's on a Pod as the control.
