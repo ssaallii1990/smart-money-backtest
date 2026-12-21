@@ -63,15 +63,20 @@ def main(day_from, day_to):
     if OUT.exists() and "--reparse" not in sys.argv:
         have = {r["url"]: r for r in csv.DictReader(OUT.open(encoding="utf-8"))}
     docs = search(day_from, day_to)
-    new = 0
-    for d in docs:
-        url = ART + d["download_link"]
-        if url in have or not d["download_link"].endswith(".html"):
-            continue
+    todo = [d for d in docs if ART + d["download_link"] not in have and d["download_link"].endswith(".html")]
+    from concurrent.futures import ThreadPoolExecutor
+    def fetch(d):  # 3 polite parallel downloads
         try:
-            t = text_of(d["download_link"])
+            return d, text_of(d["download_link"])
         except Exception as e:
-            print("skip", url, e); continue
+            print("skip", d["download_link"], e); return d, None
+    new = 0
+    with ThreadPoolExecutor(3) as ex:
+        results = list(ex.map(fetch, todo))
+    for d, t in results:
+        url = ART + d["download_link"]
+        if t is None:
+            continue
         holder, share, isin, crossed, now, before = parse(t)
         chg = f"{float(now) - float(before):+.2f}" if now and before else ""
         have[url] = dict(published=d["publication_date"][:10], issuer=d["company"].strip(" ;"), isin=isin,
