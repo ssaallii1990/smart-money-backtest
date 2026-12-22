@@ -60,7 +60,8 @@ def parse(t):
     now = grab(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*" + num, t)
     if not now and re.search(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*Below", t, re.I):
         now = "0"  # fell below the 3% threshold
-    before = grab(r"Position of previous notification \(if applicable\)\s*" + num, t)
+    # An empty "previous position" box is followed by "8. Notified details": don't read that 8 as 8%.
+    before = grab(r"Position of previous notification \(if applicable\)\s*" + num + r"(?!\.?\s*Notified)", t)
     return holder, share, isin, crossed, now, before
 
 def main(day_from, day_to):

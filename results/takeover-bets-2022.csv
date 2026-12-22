@@ -51,7 +51,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,APPLIED GRAPHENE MATERIALS,0.2534,0.8609,0,value,all AIM companies
 2022-06-30,APPRECIATE,1.3329,0.8609,1,value,all AIM companies
 2022-06-30,APQ GLOBAL,0.4704,0.8609,0,value,all AIM companies
-2022-06-30,APTAMER,0.0662,0.8609,0,price,all AIM companies
+2022-06-30,APTAMER,0.0662,0.8609,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-06-30,AQUIS EXCHANGE,0.9788,0.8609,0,value,all AIM companies
 2022-06-30,ARBUTHNOT BANKING,1.0377,0.8609,0,price,all AIM companies
 2022-06-30,ARC MINERALS,0.8269,0.8609,0,price,all AIM companies
@@ -87,8 +87,8 @@ T,company,bet,index,bid,how,groups
 2022-06-30,BASE RESOURCES,0.5553,0.8609,0,value,all AIM companies
 2022-06-30,BEEKS FINANCIAL CLOUD,0.7461,0.8609,0,price,all AIM companies
 2022-06-30,BEGBIES TRAYNOR,0.8793,0.8609,0,value,all AIM companies
-2022-06-30,BELLUSCURA,0.4265,0.8609,0,value,all AIM companies
-2022-06-30,BELVOIR,0.8595,0.8609,0,value,all AIM companies
+2022-06-30,BELLUSCURA,0.4265,0.8609,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
+2022-06-30,BELVOIR,0.8595,0.8609,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-06-30,BENCHMARK,0.8311,0.8609,0,value,all AIM companies
 2022-06-30,BENS CREEK,0.2466,0.8609,0,value,all AIM companies|holder with 25%+
 2022-06-30,BEOWULF MINING,0.3610,0.8609,0,price,all AIM companies
@@ -200,7 +200,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,CVS,1.1375,0.8609,0,price,all AIM companies
 2022-06-30,CYANCONNODE,1.2651,0.8609,0,value,all AIM companies
 2022-06-30,D4T4 SOLUTIONS,0.6571,0.8609,0,price,all AIM companies
-2022-06-30,DEEPMATTER,0.2795,0.8609,0,value,all AIM companies|holder with 25%+
+2022-06-30,DEEPMATTER,0.2795,0.8609,0,value,all AIM companies|a master adding|holder with 25%+
 2022-06-30,DEEPVERGE,0.0476,0.8609,0,value,all AIM companies
 2022-06-30,DEKEL AGRI VISION,0.8302,0.8609,0,price,all AIM companies
 2022-06-30,DELTEX MEDICAL,0.9959,0.8609,0,value,all AIM companies
@@ -247,7 +247,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,EMPYREAN ENERGY,0.5727,0.8609,0,price,all AIM companies
 2022-06-30,ENERAQUA TECHNOLOGIES,0.3975,0.8609,0,value,all AIM companies
 2022-06-30,ENGAGE XR,0.5032,0.8609,0,value,all AIM companies
-2022-06-30,ENSILICA,1.3486,0.8609,0,price,all AIM companies
+2022-06-30,ENSILICA,1.3486,0.8609,0,price,all AIM companies|a master adding
 2022-06-30,ENTEQ TECHNOLOGIES,0.6138,0.8609,0,value,all AIM companies|a master holding 10%+
 2022-06-30,ENWELL ENERGY,0.5220,0.8609,0,price,all AIM companies
 2022-06-30,EPWIN,0.8048,0.8609,0,value,all AIM companies
@@ -289,7 +289,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,FRENKEL TOPPING,0.8545,0.8609,0,value,all AIM companies
 2022-06-30,FRONTIER DEVELOPMENTS,0.4046,0.8609,0,price,all AIM companies
 2022-06-30,FRONTIER IP,0.6011,0.8609,0,price,all AIM companies|a master adding
-2022-06-30,FRP ADVISORY,0.7640,0.8609,0,price,all AIM companies
+2022-06-30,FRP ADVISORY,0.7640,0.8609,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-06-30,FULCRUM UTILITY SERVICES LD,0.1520,0.8609,0,value,all AIM companies
 2022-06-30,FUSION ANTIBODIES,0.1841,0.8609,0,price,all AIM companies
 2022-06-30,FUTURA MEDICAL,1.8928,0.8609,0,price,all AIM companies|holder with 25%+
@@ -358,7 +358,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,IDE,0.7380,0.8609,0,value,all AIM companies
 2022-06-30,IDOX,1.0986,0.8609,0,value,all AIM companies
 2022-06-30,IENERGIZER,0.1406,0.8609,0,value,all AIM companies
-2022-06-30,IG DESIGN,1.5002,0.8609,0,price,all AIM companies|a master holding 10%+
+2022-06-30,IG DESIGN,1.5002,0.8609,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-06-30,IGAS ENERGY,0.3740,0.8609,0,price,all AIM companies
 2022-06-30,ILIKA,0.6220,0.8609,0,price,all AIM companies
 2022-06-30,IMAGE SCAN,1.3105,0.8609,0,price,all AIM companies
@@ -382,7 +382,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,INTELLIGENT ULTRASOUND,0.7251,0.8609,0,value,all AIM companies
 2022-06-30,INTERCEDE,1.0906,0.8609,0,price,all AIM companies
 2022-06-30,INTUITIVE INVESTMENTS,0.3250,0.8609,0,value,all AIM companies
-2022-06-30,INVINITY ENERGY SYSTEMS,1.0379,0.8609,0,price,all AIM companies
+2022-06-30,INVINITY ENERGY SYSTEMS,1.0379,0.8609,0,price,all AIM companies|a master adding
 2022-06-30,IOFINA,1.1807,0.8609,0,price,all AIM companies
 2022-06-30,IOG,0.1585,0.8609,0,value,all AIM companies|holder with 25%+
 2022-06-30,IOMART,0.9456,0.8609,0,price,all AIM companies|a master holding 10%+
@@ -420,14 +420,14 @@ T,company,bet,index,bid,how,groups
 2022-06-30,KEYWORDS STUDIOS,0.7999,0.8609,0,value,all AIM companies|a master adding|a master adding + worth over £250m
 2022-06-30,KIBO ENERGY,0.6716,0.8609,0,value,all AIM companies
 2022-06-30,KINGSWOOD,0.8360,0.8609,0,value,all AIM companies
-2022-06-30,KINOVO,2.4981,0.8609,0,value,all AIM companies
+2022-06-30,KINOVO,2.4981,0.8609,0,value,all AIM companies|a master adding
 2022-06-30,KISTOS,0.5393,0.8609,1,price,all AIM companies
-2022-06-30,KITWAVE,1.9893,0.8609,0,value,all AIM companies
+2022-06-30,KITWAVE,1.9893,0.8609,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-06-30,KNIGHTS,0.6983,0.8609,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-06-30,KODAL MINERALS,1.6779,0.8609,0,price,all AIM companies
 2022-06-30,KOOTH,1.3716,0.8609,0,price,all AIM companies
 2022-06-30,KORE POTASH,0.5185,0.8609,0,price,all AIM companies
-2022-06-30,KRM22,0.7327,0.8609,0,price,all AIM companies|a master holding 10%+
+2022-06-30,KRM22,0.7327,0.8609,0,price,all AIM companies|a master adding|a master holding 10%+
 2022-06-30,KROMEK,0.4693,0.8609,0,price,all AIM companies
 2022-06-30,KROPZ,0.2851,0.8609,0,price,all AIM companies
 2022-06-30,LANDORE RESOURCES,0.4116,0.8609,0,price,all AIM companies
@@ -530,7 +530,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,ONDINE BIOMEDICAL INC,0.2704,0.8609,0,price,all AIM companies
 2022-06-30,ONE MEDIA IP,0.6697,0.8609,0,price,all AIM companies|a master adding|a master holding 10%+
 2022-06-30,ONLINE BLOCKCHAIN,0.7487,0.8609,0,value,all AIM companies
-2022-06-30,ONTHEMARKET,0.6101,0.8609,0,value,all AIM companies
+2022-06-30,ONTHEMARKET,0.6101,0.8609,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-06-30,OPEN ORPHAN,0.8208,0.8609,0,value,all AIM companies
 2022-06-30,OPG POWER VENTURES,1.3221,0.8609,0,value,all AIM companies
 2022-06-30,OPTIBIOTIX HEALTH,0.3450,0.8609,0,price,all AIM companies
@@ -582,7 +582,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,PRESIDENT ENERGY,0.5398,0.8609,0,value,all AIM companies
 2022-06-30,PRESSURE TECHNOLOGIES,0.4956,0.8609,0,price,all AIM companies
 2022-06-30,PRIMORUS INVESTMENTS,0.6855,0.8609,0,price,all AIM companies
-2022-06-30,PROPERTY FRANCHISE,0.9650,0.8609,0,price,all AIM companies
+2022-06-30,PROPERTY FRANCHISE,0.9650,0.8609,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-06-30,PROSPEX ENERGY,1.8359,0.8609,0,price,all AIM companies
 2022-06-30,PROTEOME SCIENCES,2.0321,0.8609,0,price,all AIM companies
 2022-06-30,PROTON MOTOR POWER SYSTEMS,0.8930,0.8609,0,value,all AIM companies
@@ -704,7 +704,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,TATTON ASSET MANAGEMENT,1.1017,0.8609,0,price,all AIM companies
 2022-06-30,TAVISTOCK INVESTMENTS,0.7561,0.8609,0,price,all AIM companies
 2022-06-30,TEAM,0.6545,0.8609,0,price,all AIM companies
-2022-06-30,TEAM17,0.8798,0.8609,0,price,all AIM companies
+2022-06-30,TEAM17,0.8798,0.8609,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-06-30,TEKCAPITAL,0.5224,0.8609,0,price,all AIM companies
 2022-06-30,TEKMAR,1.6314,0.8609,0,price,all AIM companies
 2022-06-30,TEN LIFESTYLE,1.6130,0.8609,0,price,all AIM companies
@@ -792,7 +792,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,WINDWARD,0.4972,0.8609,0,value,all AIM companies
 2022-06-30,WISHBONE GOLD,0.1774,0.8609,0,price,all AIM companies
 2022-06-30,WOODBOIS,0.1710,0.8609,0,value,all AIM companies
-2022-06-30,WYNNSTAY,0.7185,0.8609,0,price,all AIM companies
+2022-06-30,WYNNSTAY,0.7185,0.8609,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-06-30,WYNNSTAY PROPERTIES,0.9446,0.8609,0,price,all AIM companies
 2022-06-30,XEROS TECHNOLOGY,0.0789,0.8609,0,price,all AIM companies
 2022-06-30,XLMEDIA,0.2598,0.8609,0,value,all AIM companies
@@ -809,7 +809,7 @@ T,company,bet,index,bid,how,groups
 2022-06-30,ZENOVA,0.1942,0.8609,0,price,all AIM companies
 2022-06-30,ZEPHYR ENERGY,0.8219,0.8609,0,price,all AIM companies
 2022-06-30,ZINC MEDIA,0.7571,0.8609,0,price,all AIM companies
-2022-06-30,ZINNWALD LITHIUM,1.8912,0.8609,0,value,all AIM companies
+2022-06-30,ZINNWALD LITHIUM,1.8912,0.8609,0,value,all AIM companies|a master adding
 2022-06-30,ZOO DIGITAL,1.1485,0.8609,0,price,all AIM companies
 2022-06-30,ZYTRONIC,0.6118,0.8609,0,value,all AIM companies
 2022-09-30,1SPATIAL,1.0952,0.8698,0,value,all AIM companies
@@ -864,7 +864,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,APPLIED GRAPHENE MATERIALS,0.3804,0.8698,0,value,all AIM companies
 2022-09-30,APPRECIATE,1.4920,0.8698,1,value,all AIM companies|a master adding
 2022-09-30,APQ GLOBAL,0.4037,0.8698,0,value,all AIM companies
-2022-09-30,APTAMER,0.0142,0.8698,0,price,all AIM companies
+2022-09-30,APTAMER,0.0142,0.8698,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,AQUIS EXCHANGE,1.1613,0.8698,0,value,all AIM companies
 2022-09-30,ARBUTHNOT BANKING,1.2130,0.8698,0,price,all AIM companies
 2022-09-30,ARC MINERALS,0.4371,0.8698,0,price,all AIM companies
@@ -880,7 +880,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,ARROW EXPLORATION CORP,1.0204,0.8698,0,price,all AIM companies
 2022-09-30,ARTEMIS RESOURCES,0.5248,0.8698,0,value,all AIM companies
 2022-09-30,ASCENT RESOURCES,0.8554,0.8698,0,price,all AIM companies
-2022-09-30,ASHTEAD TECHNOLOGY,1.7015,0.8698,0,price,all AIM companies
+2022-09-30,ASHTEAD TECHNOLOGY,1.7015,0.8698,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,ASIAMET RESOURCES,0.8950,0.8698,0,price,all AIM companies
 2022-09-30,ASIMILAR,0.1741,0.8698,0,value,all AIM companies
 2022-09-30,ATALAYA MINING,1.6751,0.8698,0,value,all AIM companies
@@ -902,7 +902,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,BASE RESOURCES,0.5051,0.8698,0,value,all AIM companies
 2022-09-30,BEEKS FINANCIAL CLOUD,0.6456,0.8698,0,price,all AIM companies
 2022-09-30,BEGBIES TRAYNOR,0.7691,0.8698,0,value,all AIM companies
-2022-09-30,BELLUSCURA,0.6017,0.8698,0,value,all AIM companies
+2022-09-30,BELLUSCURA,0.6017,0.8698,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,BELVOIR,0.9741,0.8698,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-09-30,BENCHMARK,0.9378,0.8698,0,value,all AIM companies
 2022-09-30,BENS CREEK,0.5332,0.8698,0,value,all AIM companies|holder with 25%+
@@ -925,7 +925,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,BLUEROCK DIAMONDS,0.2734,0.8698,0,value,all AIM companies|holder with 25%+
 2022-09-30,BOKU INC,1.2005,0.8698,0,price,all AIM companies
 2022-09-30,BONHILL,0.6131,0.8698,0,value,all AIM companies|a master adding|a master holding 10%+
-2022-09-30,BOOHOO,0.7982,0.8698,0,price,all AIM companies
+2022-09-30,BOOHOO,0.7982,0.8698,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-09-30,BORDERS SOUTHERN PETROLEUM,0.5491,0.8698,0,price,all AIM companies
 2022-09-30,BOTSWANA DIAMONDS,0.7318,0.8698,0,price,all AIM companies
 2022-09-30,BOWLEVEN,0.2053,0.8698,0,value,all AIM companies
@@ -1012,7 +1012,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,CVS,0.8738,0.8698,0,price,all AIM companies
 2022-09-30,CYANCONNODE,1.0236,0.8698,0,value,all AIM companies
 2022-09-30,D4T4 SOLUTIONS,0.7037,0.8698,0,price,all AIM companies
-2022-09-30,DEEPMATTER,0.2776,0.8698,0,value,all AIM companies|holder with 25%+
+2022-09-30,DEEPMATTER,0.2776,0.8698,0,value,all AIM companies|a master adding|holder with 25%+
 2022-09-30,DEEPVERGE,0.0574,0.8698,0,value,all AIM companies
 2022-09-30,DEKEL AGRI VISION,0.8737,0.8698,0,price,all AIM companies
 2022-09-30,DELTEX MEDICAL,0.1803,0.8698,0,value,all AIM companies
@@ -1057,7 +1057,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,EMPYREAN ENERGY,0.8669,0.8698,0,price,all AIM companies
 2022-09-30,ENERAQUA TECHNOLOGIES,0.4390,0.8698,0,value,all AIM companies
 2022-09-30,ENGAGE XR,0.4025,0.8698,0,value,all AIM companies|a master holding 10%+
-2022-09-30,ENSILICA,1.4218,0.8698,0,price,all AIM companies
+2022-09-30,ENSILICA,1.4218,0.8698,0,price,all AIM companies|a master adding
 2022-09-30,ENTEQ TECHNOLOGIES,1.2951,0.8698,0,value,all AIM companies|a master holding 10%+
 2022-09-30,ENWELL ENERGY,0.4746,0.8698,0,price,all AIM companies
 2022-09-30,EPWIN,0.8295,0.8698,0,value,all AIM companies
@@ -1099,7 +1099,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,FRENKEL TOPPING,0.9273,0.8698,0,value,all AIM companies
 2022-09-30,FRONTIER DEVELOPMENTS,0.1501,0.8698,0,price,all AIM companies
 2022-09-30,FRONTIER IP,0.8364,0.8698,0,price,all AIM companies|a master adding
-2022-09-30,FRP ADVISORY,0.7022,0.8698,0,price,all AIM companies
+2022-09-30,FRP ADVISORY,0.7022,0.8698,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-09-30,FULCRUM UTILITY SERVICES LD,0.0206,0.8698,0,value,all AIM companies
 2022-09-30,FUSION ANTIBODIES,0.1089,0.8698,0,price,all AIM companies
 2022-09-30,FUTURA MEDICAL,1.0264,0.8698,0,price,all AIM companies|holder with 25%+
@@ -1167,7 +1167,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,IDE,0.7380,0.8698,0,value,all AIM companies|a master holding 10%+
 2022-09-30,IDOX,0.9356,0.8698,0,value,all AIM companies
 2022-09-30,IENERGIZER,0.1403,0.8698,0,value,all AIM companies
-2022-09-30,IG DESIGN,1.6163,0.8698,0,price,all AIM companies|a master holding 10%+
+2022-09-30,IG DESIGN,1.6163,0.8698,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-09-30,IGAS ENERGY,0.1755,0.8698,0,price,all AIM companies
 2022-09-30,ILIKA,0.5389,0.8698,0,price,all AIM companies
 2022-09-30,IMAGE SCAN,1.1848,0.8698,0,price,all AIM companies
@@ -1190,7 +1190,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,INTELLIGENT ULTRASOUND,1.1594,0.8698,0,value,all AIM companies
 2022-09-30,INTERCEDE,1.0875,0.8698,0,price,all AIM companies
 2022-09-30,INTUITIVE INVESTMENTS,1.0691,0.8698,0,value,all AIM companies
-2022-09-30,INVINITY ENERGY SYSTEMS,1.7238,0.8698,0,price,all AIM companies
+2022-09-30,INVINITY ENERGY SYSTEMS,1.7238,0.8698,0,price,all AIM companies|a master adding
 2022-09-30,IOFINA,1.0810,0.8698,0,price,all AIM companies
 2022-09-30,IOG,0.0437,0.8698,0,value,all AIM companies|holder with 25%+
 2022-09-30,IOMART,0.9365,0.8698,0,price,all AIM companies|a master holding 10%+
@@ -1228,14 +1228,14 @@ T,company,bet,index,bid,how,groups
 2022-09-30,KEYWORDS STUDIOS,0.6397,0.8698,0,value,all AIM companies|a master adding|a master adding + worth over £250m
 2022-09-30,KIBO ENERGY,0.3392,0.8698,0,value,all AIM companies
 2022-09-30,KINGSWOOD,0.6341,0.8698,0,value,all AIM companies
-2022-09-30,KINOVO,1.8111,0.8698,1,value,all AIM companies|holder with 25%+
+2022-09-30,KINOVO,1.8111,0.8698,1,value,all AIM companies|a master adding|holder with 25%+
 2022-09-30,KISTOS,0.3492,0.8698,1,price,all AIM companies
-2022-09-30,KITWAVE,1.6998,0.8698,0,value,all AIM companies
+2022-09-30,KITWAVE,1.6998,0.8698,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,KNIGHTS,1.1675,0.8698,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-09-30,KODAL MINERALS,1.7261,0.8698,0,price,all AIM companies
 2022-09-30,KOOTH,2.5174,0.8698,0,price,all AIM companies
 2022-09-30,KORE POTASH,0.5737,0.8698,0,price,all AIM companies
-2022-09-30,KRM22,0.6186,0.8698,0,price,all AIM companies|a master holding 10%+
+2022-09-30,KRM22,0.6186,0.8698,0,price,all AIM companies|a master adding|a master holding 10%+
 2022-09-30,KROMEK,0.4272,0.8698,0,price,all AIM companies
 2022-09-30,KROPZ,0.5281,0.8698,0,price,all AIM companies
 2022-09-30,LANDORE RESOURCES,0.5293,0.8698,0,price,all AIM companies
@@ -1248,7 +1248,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,LEXINGTON GOLD,1.2502,0.8698,0,price,all AIM companies
 2022-09-30,LIBERTINE,0.1232,0.8698,0,value,all AIM companies|a master adding|a master holding 10%+
 2022-09-30,LIFE SCIENCE REIT,0.9095,0.8698,0,value,all AIM companies
-2022-09-30,LIFESAFE,0.8508,0.8698,0,value,all AIM companies
+2022-09-30,LIFESAFE,0.8508,0.8698,0,value,all AIM companies|a master adding
 2022-09-30,LIGHT SCIENCE TECHNOLOGIES,0.3485,0.8698,0,price,all AIM companies
 2022-09-30,LIKEWISE,0.9057,0.8698,0,price,all AIM companies
 2022-09-30,LIMITLESS EARTH,0.2724,0.8698,0,price,all AIM companies
@@ -1273,7 +1273,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,MANX FINANCIAL,1.7400,0.8698,0,price,all AIM companies
 2022-09-30,MARECHALE CAPITAL,0.9092,0.8698,0,price,all AIM companies
 2022-09-30,MARKS ELECTRICAL,1.7821,0.8698,0,price,all AIM companies
-2022-09-30,MARLOWE,0.6912,0.8698,0,value,all AIM companies
+2022-09-30,MARLOWE,0.6912,0.8698,0,value,all AIM companies|a master adding|a master adding + worth over £250m
 2022-09-30,MARWYN ACQUISITION COMPANY,1.0082,0.8698,0,value,all AIM companies
 2022-09-30,MATTIOLI WOODS,0.8691,0.8698,0,value,all AIM companies|a master adding|a master adding + worth over £250m
 2022-09-30,MAXCYTE INC,0.4205,0.8698,0,value,all AIM companies
@@ -1340,7 +1340,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,ONDINE BIOMEDICAL INC,0.2901,0.8698,0,price,all AIM companies
 2022-09-30,ONE MEDIA IP,0.7788,0.8698,0,price,all AIM companies|a master adding|a master holding 10%+
 2022-09-30,ONLINE BLOCKCHAIN,0.8065,0.8698,0,value,all AIM companies
-2022-09-30,ONTHEMARKET,0.7252,0.8698,0,value,all AIM companies
+2022-09-30,ONTHEMARKET,0.7252,0.8698,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,OPG POWER VENTURES,1.4757,0.8698,0,value,all AIM companies
 2022-09-30,OPTIBIOTIX HEALTH,1.4529,0.8698,0,price,all AIM companies
 2022-09-30,ORACLE POWER,0.3326,0.8698,0,price,all AIM companies
@@ -1364,7 +1364,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,PATHFINDER MINERALS,0.4948,0.8698,0,price,all AIM companies
 2022-09-30,PCI PAL,0.9607,0.8698,0,price,all AIM companies
 2022-09-30,PEBBLE BEACH SYSTEMS,0.7444,0.8698,0,price,all AIM companies
-2022-09-30,PEEL HUNT,0.9578,0.8698,0,price,all AIM companies
+2022-09-30,PEEL HUNT,0.9578,0.8698,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,PELATRO,0.0838,0.8698,0,value,all AIM companies
 2022-09-30,PENNANT INTERNATIONAL,0.9879,0.8698,0,price,all AIM companies|a master holding 10%+
 2022-09-30,PERSONAL,0.9313,0.8698,0,price,all AIM companies|holder with 25%+
@@ -1379,7 +1379,6 @@ T,company,bet,index,bid,how,groups
 2022-09-30,PIPEHAWK,0.7667,0.8698,0,price,all AIM companies
 2022-09-30,PITTARDS,0.1029,0.8698,0,value,all AIM companies|holder with 25%+
 2022-09-30,PLANT HEALTH CARE,0.4817,0.8698,0,price,all AIM companies
-2022-09-30,PLEXUS,11.7039,0.8698,0,price,all AIM companies
 2022-09-30,POLAR CAPITAL,0.9812,0.8698,0,price,all AIM companies
 2022-09-30,POLAREAN IMAGING,0.2239,0.8698,0,value,all AIM companies
 2022-09-30,POOLBEG PHARMA,1.5435,0.8698,0,price,all AIM companies
@@ -1452,7 +1451,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,SEED INNOVATIONS,1.4594,0.8698,0,price,all AIM companies
 2022-09-30,SEEEN,0.7787,0.8698,0,price,all AIM companies
 2022-09-30,SEEING MACHINES,0.9237,0.8698,0,price,all AIM companies
-2022-09-30,SERABI GOLD,0.9498,0.8698,0,price,all AIM companies
+2022-09-30,SERABI GOLD,0.9498,0.8698,0,price,all AIM companies|a master adding
 2022-09-30,SERINUS ENERGY,0.2184,0.8698,0,value,all AIM companies
 2022-09-30,SHANTA GOLD,1.0713,0.8698,1,value,all AIM companies
 2022-09-30,SHEARWATER,0.4144,0.8698,0,price,all AIM companies
@@ -1508,7 +1507,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,TATTON ASSET MANAGEMENT,1.3419,0.8698,0,price,all AIM companies
 2022-09-30,TAVISTOCK INVESTMENTS,0.5440,0.8698,0,price,all AIM companies
 2022-09-30,TEAM,0.5784,0.8698,0,price,all AIM companies
-2022-09-30,TEAM17,0.7018,0.8698,0,price,all AIM companies
+2022-09-30,TEAM17,0.7018,0.8698,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-09-30,TEKCAPITAL,0.6066,0.8698,0,price,all AIM companies
 2022-09-30,TEKMAR,1.3116,0.8698,0,price,all AIM companies
 2022-09-30,TEN LIFESTYLE,1.8181,0.8698,0,price,all AIM companies
@@ -1593,7 +1592,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,WINDWARD,0.7583,0.8698,0,value,all AIM companies
 2022-09-30,WISHBONE GOLD,0.2091,0.8698,0,price,all AIM companies
 2022-09-30,WOODBOIS,0.2246,0.8698,0,value,all AIM companies
-2022-09-30,WYNNSTAY,0.6027,0.8698,0,price,all AIM companies
+2022-09-30,WYNNSTAY,0.6027,0.8698,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-09-30,WYNNSTAY PROPERTIES,1.0069,0.8698,0,price,all AIM companies
 2022-09-30,XEROS TECHNOLOGY,0.4452,0.8698,0,price,all AIM companies
 2022-09-30,XLMEDIA,0.3790,0.8698,0,value,all AIM companies
@@ -1610,7 +1609,7 @@ T,company,bet,index,bid,how,groups
 2022-09-30,ZENOVA,0.3030,0.8698,0,price,all AIM companies
 2022-09-30,ZEPHYR ENERGY,0.4746,0.8698,0,price,all AIM companies
 2022-09-30,ZINC MEDIA,0.9308,0.8698,0,price,all AIM companies
-2022-09-30,ZINNWALD LITHIUM,1.5274,0.8698,0,value,all AIM companies
+2022-09-30,ZINNWALD LITHIUM,1.5274,0.8698,0,value,all AIM companies|a master adding
 2022-09-30,ZOO DIGITAL,0.3167,0.8698,0,price,all AIM companies
 2022-09-30,ZYTRONIC,0.7318,0.8698,0,value,all AIM companies
 2022-12-31,1SPATIAL,0.9425,0.8993,0,value,all AIM companies
@@ -1678,7 +1677,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,ARROW EXPLORATION CORP,0.9155,0.8993,0,price,all AIM companies
 2022-12-31,ARTEMIS RESOURCES,0.9555,0.8993,0,value,all AIM companies
 2022-12-31,ASCENT RESOURCES,0.5269,0.8993,0,price,all AIM companies
-2022-12-31,ASHTEAD TECHNOLOGY,1.7265,0.8993,0,price,all AIM companies
+2022-12-31,ASHTEAD TECHNOLOGY,1.7265,0.8993,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-12-31,ASIAMET RESOURCES,0.6691,0.8993,0,price,all AIM companies
 2022-12-31,ASIMILAR,0.6520,0.8993,0,value,all AIM companies
 2022-12-31,ATALAYA MINING,1.0294,0.8993,0,value,all AIM companies
@@ -1700,7 +1699,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,BEACON ENERGY,0.5269,0.8993,0,price,all AIM companies
 2022-12-31,BEEKS FINANCIAL CLOUD,0.7645,0.8993,0,price,all AIM companies
 2022-12-31,BEGBIES TRAYNOR,0.7737,0.8993,0,value,all AIM companies
-2022-12-31,BELLUSCURA,0.3730,0.8993,1,value,all AIM companies
+2022-12-31,BELLUSCURA,0.3730,0.8993,1,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,BELVOIR,1.2530,0.8993,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-12-31,BENCHMARK,0.8661,0.8993,0,value,all AIM companies|3+ holders of 10%+|holder with 25%+
 2022-12-31,BENS CREEK,0.4592,0.8993,0,value,all AIM companies|holder with 25%+
@@ -1721,9 +1720,9 @@ T,company,bet,index,bid,how,groups
 2022-12-31,BLUE STAR CAPITAL,0.6165,0.8993,0,price,all AIM companies
 2022-12-31,BLUEJAY MINING,0.1260,0.8993,0,price,all AIM companies
 2022-12-31,BLUEROCK DIAMONDS,0.4704,0.8993,0,value,all AIM companies|holder with 25%+
-2022-12-31,BOKU INC,0.9173,0.8993,0,price,all AIM companies
+2022-12-31,BOKU INC,0.9173,0.8993,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-12-31,BONHILL,0.4552,0.8993,0,value,all AIM companies|a master adding|a master holding 10%+
-2022-12-31,BOOHOO,0.9305,0.8993,0,price,all AIM companies
+2022-12-31,BOOHOO,0.9305,0.8993,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-12-31,BORDERS SOUTHERN PETROLEUM,0.9932,0.8993,0,price,all AIM companies
 2022-12-31,BOTSWANA DIAMONDS,0.5587,0.8993,0,price,all AIM companies
 2022-12-31,BOWLEVEN,0.2773,0.8993,0,value,all AIM companies
@@ -1850,7 +1849,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,EMPYREAN ENERGY,0.6346,0.8993,0,price,all AIM companies
 2022-12-31,ENERAQUA TECHNOLOGIES,0.1265,0.8993,0,value,all AIM companies
 2022-12-31,ENGAGE XR,0.6062,0.8993,0,value,all AIM companies|a master holding 10%+
-2022-12-31,ENSILICA,0.4182,0.8993,0,price,all AIM companies
+2022-12-31,ENSILICA,0.4182,0.8993,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,ENTEQ TECHNOLOGIES,0.7879,0.8993,0,value,all AIM companies|a master holding 10%+
 2022-12-31,ENWELL ENERGY,0.8989,0.8993,0,price,all AIM companies
 2022-12-31,EPWIN,1.0551,0.8993,0,value,all AIM companies
@@ -1891,7 +1890,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,FRENKEL TOPPING,0.7394,0.8993,0,value,all AIM companies
 2022-12-31,FRONTIER DEVELOPMENTS,0.1345,0.8993,0,price,all AIM companies
 2022-12-31,FRONTIER IP,0.4323,0.8993,0,price,all AIM companies|a master adding
-2022-12-31,FRP ADVISORY,0.7814,0.8993,0,price,all AIM companies
+2022-12-31,FRP ADVISORY,0.7814,0.8993,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-12-31,FULCRUM UTILITY SERVICES LD,0.1380,0.8993,0,value,all AIM companies
 2022-12-31,FUSION ANTIBODIES,0.0889,0.8993,0,price,all AIM companies
 2022-12-31,FUTURA MEDICAL,0.5193,0.8993,0,price,all AIM companies|holder with 25%+
@@ -1901,7 +1900,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,GAMA AVIATION,1.5278,0.8993,0,value,all AIM companies
 2022-12-31,GAMING REALMS,1.3041,0.8993,0,price,all AIM companies
 2022-12-31,GAMMA COMMUNICATIONS,0.9602,0.8993,0,price,all AIM companies
-2022-12-31,GATELEY,0.8473,0.8993,0,price,all AIM companies
+2022-12-31,GATELEY,0.8473,0.8993,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,GATTACA,1.9508,0.8993,0,price,all AIM companies
 2022-12-31,GB,0.7758,0.8993,0,price,all AIM companies
 2022-12-31,GCM RESOURCES,0.5351,0.8993,0,price,all AIM companies
@@ -1921,7 +1920,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,GLOBALWORTH REAL ESTATE INVESTMENTS,0.7041,0.8993,0,price,all AIM companies
 2022-12-31,GOLDPLAT,0.5416,0.8993,0,price,all AIM companies
 2022-12-31,GOLDSTONE RESOURCES,0.6579,0.8993,0,price,all AIM companies
-2022-12-31,GOOCH HOUSEGO,1.0716,0.8993,0,value,all AIM companies
+2022-12-31,GOOCH HOUSEGO,1.0716,0.8993,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,GOOD ENERGY,1.9221,0.8993,0,value,all AIM companies|holder with 25%+
 2022-12-31,GRAFENIA,2.2091,0.8993,0,price,all AIM companies
 2022-12-31,GRC INTERNATIONAL,0.1469,0.8993,0,value,all AIM companies
@@ -1959,7 +1958,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,I3 ENERGY,0.4325,0.8993,0,value,all AIM companies|a master holding 10%+|3+ holders of 10%+
 2022-12-31,IDOX,1.0114,0.8993,0,value,all AIM companies|a master adding|a master adding + worth over £250m|a master holding 10%+
 2022-12-31,IENERGIZER,0.1638,0.8993,0,value,all AIM companies
-2022-12-31,IG DESIGN,1.2131,0.8993,0,price,all AIM companies|a master holding 10%+
+2022-12-31,IG DESIGN,1.2131,0.8993,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2022-12-31,IGAS ENERGY,0.5890,0.8993,0,price,all AIM companies
 2022-12-31,ILIKA,1.3441,0.8993,0,price,all AIM companies
 2022-12-31,IMAGE SCAN,0.8364,0.8993,0,price,all AIM companies
@@ -1981,7 +1980,6 @@ T,company,bet,index,bid,how,groups
 2022-12-31,INSTEM,1.0225,0.8993,1,value,all AIM companies
 2022-12-31,INTELLIGENT ULTRASOUND,1.0794,0.8993,0,value,all AIM companies
 2022-12-31,INTERCEDE,1.7810,0.8993,0,price,all AIM companies
-2022-12-31,INTUITIVE INVESTMENTS,53.2693,0.8993,0,value,all AIM companies
 2022-12-31,INVINITY ENERGY SYSTEMS,0.8039,0.8993,0,price,all AIM companies
 2022-12-31,IOFINA,1.2097,0.8993,0,price,all AIM companies
 2022-12-31,IOG,0.0539,0.8993,0,value,all AIM companies|holder with 25%+
@@ -2020,12 +2018,12 @@ T,company,bet,index,bid,how,groups
 2022-12-31,KIBO ENERGY,0.3516,0.8993,0,value,all AIM companies
 2022-12-31,KINGSWOOD,0.5332,0.8993,0,value,all AIM companies
 2022-12-31,KINOVO,1.6679,0.8993,1,value,all AIM companies|holder with 25%+
-2022-12-31,KITWAVE,1.2496,0.8993,0,value,all AIM companies
+2022-12-31,KITWAVE,1.2496,0.8993,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,KNIGHTS,1.0368,0.8993,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m
 2022-12-31,KODAL MINERALS,1.1942,0.8993,0,price,all AIM companies
 2022-12-31,KOOTH,1.9416,0.8993,0,price,all AIM companies
 2022-12-31,KORE POTASH,0.8065,0.8993,0,price,all AIM companies
-2022-12-31,KRM22,0.6175,0.8993,0,price,all AIM companies|a master holding 10%+
+2022-12-31,KRM22,0.6175,0.8993,0,price,all AIM companies|a master adding|a master holding 10%+
 2022-12-31,KROMEK,0.4464,0.8993,0,price,all AIM companies
 2022-12-31,KROPZ,0.3666,0.8993,0,price,all AIM companies
 2022-12-31,LANDORE RESOURCES,0.1632,0.8993,0,price,all AIM companies
@@ -2037,7 +2035,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,LENDINVEST,0.3101,0.8993,0,price,all AIM companies|holder with 25%+
 2022-12-31,LEXINGTON GOLD,0.7582,0.8993,0,price,all AIM companies
 2022-12-31,LIBERTINE,0.1720,0.8993,0,value,all AIM companies|a master holding 10%+
-2022-12-31,LIFESAFE,0.3875,0.8993,0,value,all AIM companies
+2022-12-31,LIFESAFE,0.3875,0.8993,0,value,all AIM companies|a master adding
 2022-12-31,LIGHT SCIENCE TECHNOLOGIES,0.6291,0.8993,0,price,all AIM companies
 2022-12-31,LIKEWISE,1.1855,0.8993,0,price,all AIM companies
 2022-12-31,LIMITLESS EARTH,0.4234,0.8993,0,price,all AIM companies
@@ -2128,7 +2126,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,ONDINE BIOMEDICAL INC,0.4016,0.8993,0,price,all AIM companies
 2022-12-31,ONE MEDIA IP,0.7904,0.8993,0,price,all AIM companies|a master adding|a master holding 10%+
 2022-12-31,ONLINE BLOCKCHAIN,1.3304,0.8993,0,value,all AIM companies
-2022-12-31,ONTHEMARKET,1.6389,0.8993,1,value,all AIM companies
+2022-12-31,ONTHEMARKET,1.6389,0.8993,1,value,all AIM companies|a master adding
 2022-12-31,OPG POWER VENTURES,1.7522,0.8993,0,value,all AIM companies
 2022-12-31,OPTIBIOTIX HEALTH,1.8992,0.8993,0,price,all AIM companies
 2022-12-31,ORACLE POWER,0.1469,0.8993,0,price,all AIM companies
@@ -2151,7 +2149,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,PATHFINDER MINERALS,0.5447,0.8993,0,price,all AIM companies
 2022-12-31,PCI PAL,1.1924,0.8993,0,price,all AIM companies
 2022-12-31,PEBBLE BEACH SYSTEMS,1.0058,0.8993,0,price,all AIM companies
-2022-12-31,PEEL HUNT,1.2820,0.8993,0,price,all AIM companies
+2022-12-31,PEEL HUNT,1.2820,0.8993,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,PELATRO,0.1608,0.8993,0,value,all AIM companies
 2022-12-31,PENNANT INTERNATIONAL,0.9723,0.8993,0,price,all AIM companies|a master holding 10%+
 2022-12-31,PERSONAL,0.8984,0.8993,0,price,all AIM companies|holder with 25%+
@@ -2164,7 +2162,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,PHSC,1.2269,0.8993,0,price,all AIM companies
 2022-12-31,PHYSIOMICS,0.5282,0.8993,0,price,all AIM companies
 2022-12-31,PIPEHAWK,0.5353,0.8993,0,price,all AIM companies
-2022-12-31,PITTARDS,0.0912,0.8993,0,value,all AIM companies|holder with 25%+
+2022-12-31,PITTARDS,0.0912,0.8993,0,value,all AIM companies|a master adding|holder with 25%+
 2022-12-31,PLANT HEALTH CARE,0.9565,0.8993,0,price,all AIM companies
 2022-12-31,PLEXUS,8.6025,0.8993,0,price,all AIM companies
 2022-12-31,POLAR CAPITAL,0.8890,0.8993,0,price,all AIM companies
@@ -2239,7 +2237,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,SEED INNOVATIONS,0.8899,0.8993,0,price,all AIM companies
 2022-12-31,SEEEN,0.8323,0.8993,0,price,all AIM companies
 2022-12-31,SEEING MACHINES,0.7770,0.8993,0,price,all AIM companies
-2022-12-31,SERABI GOLD,1.5368,0.8993,0,price,all AIM companies
+2022-12-31,SERABI GOLD,1.5368,0.8993,0,price,all AIM companies|a master adding
 2022-12-31,SERINUS ENERGY,0.2136,0.8993,0,value,all AIM companies
 2022-12-31,SHEARWATER,0.4243,0.8993,0,price,all AIM companies
 2022-12-31,SHIELD THERAPEUTICS,0.9529,0.8993,0,price,all AIM companies|holder with 25%+
@@ -2286,7 +2284,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,SYNAIRGEN,0.4163,0.8993,0,value,all AIM companies|holder with 25%+
 2022-12-31,SYNECTICS,1.1331,0.8993,0,price,all AIM companies
 2022-12-31,SYNERGIA ENERGY,1.0378,0.8993,0,price,all AIM companies
-2022-12-31,SYSGROUP,1.1089,0.8993,0,price,all AIM companies
+2022-12-31,SYSGROUP,1.1089,0.8993,0,price,all AIM companies|a master adding
 2022-12-31,SYSTEM1,2.0187,0.8993,0,price,all AIM companies
 2022-12-31,T42 IOT TRACKING SOLUTIONS,0.3981,0.8993,0,price,all AIM companies
 2022-12-31,TANDEM,0.5281,0.8993,0,price,all AIM companies
@@ -2295,7 +2293,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,TATTON ASSET MANAGEMENT,1.1295,0.8993,0,price,all AIM companies
 2022-12-31,TAVISTOCK INVESTMENTS,0.6877,0.8993,0,price,all AIM companies
 2022-12-31,TEAM,0.5965,0.8993,0,price,all AIM companies
-2022-12-31,TEAM17,0.4127,0.8993,0,price,all AIM companies
+2022-12-31,TEAM17,0.4127,0.8993,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2022-12-31,TEKCAPITAL,0.4091,0.8993,0,price,all AIM companies
 2022-12-31,TEKMAR,0.6651,0.8993,0,price,all AIM companies
 2022-12-31,TEN LIFESTYLE,1.1731,0.8993,0,price,all AIM companies
@@ -2378,7 +2376,7 @@ T,company,bet,index,bid,how,groups
 2022-12-31,WINDWARD,1.2086,0.8993,0,value,all AIM companies
 2022-12-31,WISHBONE GOLD,0.2522,0.8993,0,price,all AIM companies
 2022-12-31,WOODBOIS,0.8118,0.8993,0,value,all AIM companies
-2022-12-31,WYNNSTAY,0.5225,0.8993,0,price,all AIM companies
+2022-12-31,WYNNSTAY,0.5225,0.8993,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2022-12-31,WYNNSTAY PROPERTIES,0.9865,0.8993,0,price,all AIM companies
 2022-12-31,XEROS TECHNOLOGY,0.6737,0.8993,0,price,all AIM companies
 2022-12-31,XLMEDIA,0.4154,0.8993,0,value,all AIM companies
@@ -2440,7 +2438,6 @@ T,company,bet,index,bid,how,groups
 2023-03-31,ANGLESEY MINING,0.5645,0.9127,0,price,all AIM companies
 2023-03-31,ANGLING DIRECT,1.2960,0.9127,0,price,all AIM companies|a master adding|a master holding 10%+
 2023-03-31,ANGLO ASIAN MINING,0.4644,0.9127,0,price,all AIM companies
-2023-03-31,ANGUS ENERGY,94.0900,0.9127,0,price,all AIM companies|holder with 25%+
 2023-03-31,ANIMALCARE,1.2966,0.9127,0,value,all AIM companies
 2023-03-31,ANPARIO,1.1519,0.9127,0,price,all AIM companies|a master adding
 2023-03-31,APQ GLOBAL,1.2240,0.9127,0,value,all AIM companies
@@ -2459,7 +2456,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,ARROW EXPLORATION CORP,1.1662,0.9127,0,price,all AIM companies
 2023-03-31,ARTEMIS RESOURCES,1.3464,0.9127,0,value,all AIM companies
 2023-03-31,ASCENT RESOURCES,0.5041,0.9127,0,price,all AIM companies
-2023-03-31,ASHTEAD TECHNOLOGY,2.3508,0.9127,0,price,all AIM companies
+2023-03-31,ASHTEAD TECHNOLOGY,2.3508,0.9127,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-03-31,ASIAMET RESOURCES,0.5601,0.9127,0,price,all AIM companies
 2023-03-31,ASIMILAR,0.6273,0.9127,0,value,all AIM companies
 2023-03-31,ATALAYA MINING,1.1510,0.9127,0,value,all AIM companies
@@ -2481,7 +2478,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,BEACON ENERGY,0.2581,0.9127,0,price,all AIM companies
 2023-03-31,BEEKS FINANCIAL CLOUD,1.2777,0.9127,0,price,all AIM companies
 2023-03-31,BEGBIES TRAYNOR,0.8045,0.9127,0,value,all AIM companies
-2023-03-31,BELLUSCURA,0.2813,0.9127,1,value,all AIM companies
+2023-03-31,BELLUSCURA,0.2813,0.9127,1,value,all AIM companies|a master adding
 2023-03-31,BELVOIR,1.2312,0.9127,1,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-03-31,BENCHMARK,1.1631,0.9127,0,value,all AIM companies|3+ holders of 10%+|holder with 25%+
 2023-03-31,BENS CREEK,0.0157,0.9127,0,value,all AIM companies|holder with 25%+
@@ -2503,7 +2500,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,BLUEJAY MINING,0.1047,0.9127,0,price,all AIM companies
 2023-03-31,BOKU INC,1.2259,0.9127,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2023-03-31,BONHILL,0.7418,0.9127,0,value,all AIM companies|a master adding|a master holding 10%+
-2023-03-31,BOOHOO,0.5596,0.9127,0,price,all AIM companies
+2023-03-31,BOOHOO,0.5596,0.9127,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2023-03-31,BORDERS SOUTHERN PETROLEUM,0.8967,0.9127,0,price,all AIM companies
 2023-03-31,BOTSWANA DIAMONDS,0.2524,0.9127,0,price,all AIM companies
 2023-03-31,BOWLEVEN,0.9142,0.9127,0,value,all AIM companies
@@ -2630,7 +2627,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,EMPYREAN ENERGY,0.4543,0.9127,0,price,all AIM companies
 2023-03-31,ENERAQUA TECHNOLOGIES,0.1247,0.9127,0,value,all AIM companies
 2023-03-31,ENGAGE XR,0.5355,0.9127,0,value,all AIM companies|a master holding 10%+
-2023-03-31,ENSILICA,0.7347,0.9127,0,price,all AIM companies
+2023-03-31,ENSILICA,0.7347,0.9127,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-03-31,ENTEQ TECHNOLOGIES,0.7912,0.9127,0,value,all AIM companies|a master holding 10%+
 2023-03-31,ENWELL ENERGY,0.6292,0.9127,0,price,all AIM companies|holder with 25%+
 2023-03-31,EPWIN,1.1064,0.9127,0,value,all AIM companies
@@ -2740,7 +2737,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,I3 ENERGY,0.6296,0.9127,0,value,all AIM companies
 2023-03-31,IDOX,0.9468,0.9127,0,value,all AIM companies|a master adding|a master adding + worth over £250m|a master holding 10%+
 2023-03-31,IENERGIZER,0.2020,0.9127,0,value,all AIM companies
-2023-03-31,IG DESIGN,0.5597,0.9127,0,price,all AIM companies|a master holding 10%+
+2023-03-31,IG DESIGN,0.5597,0.9127,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-03-31,IGAS ENERGY,0.5623,0.9127,0,price,all AIM companies
 2023-03-31,ILIKA,0.5988,0.9127,0,price,all AIM companies
 2023-03-31,IMAGE SCAN,0.6534,0.9127,0,price,all AIM companies
@@ -2753,14 +2750,13 @@ T,company,bet,index,bid,how,groups
 2023-03-31,INGENTA,1.2302,0.9127,0,price,all AIM companies
 2023-03-31,INLAND HOMES,1.0350,0.9127,0,value,all AIM companies
 2023-03-31,INSIG AI,1.0320,0.9127,0,price,all AIM companies
-2023-03-31,INSPECS,0.4903,0.9127,0,price,all AIM companies
+2023-03-31,INSPECS,0.4903,0.9127,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-03-31,INSPIRATION HEALTHCARE,0.5364,0.9127,0,price,all AIM companies
 2023-03-31,INSPIRED,0.6222,0.9127,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|holder with 25%+
 2023-03-31,INSPIRIT ENERGY,0.4374,0.9127,0,value,all AIM companies
 2023-03-31,INSTEM,1.1538,0.9127,1,value,all AIM companies
 2023-03-31,INTELLIGENT ULTRASOUND,1.2005,0.9127,0,value,all AIM companies
 2023-03-31,INTERCEDE,1.7073,0.9127,0,price,all AIM companies
-2023-03-31,INTUITIVE INVESTMENTS,59.7676,0.9127,0,value,all AIM companies
 2023-03-31,INVINITY ENERGY SYSTEMS,0.6876,0.9127,0,price,all AIM companies
 2023-03-31,IOFINA,0.7225,0.9127,0,price,all AIM companies
 2023-03-31,IOG,0.2010,0.9127,0,value,all AIM companies|holder with 25%+
@@ -2783,7 +2779,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,JET2,1.0553,0.9127,0,price,all AIM companies
 2023-03-31,JOHN LEWIS OF HUNGERFORD,0.8346,0.9127,0,value,all AIM companies
 2023-03-31,JOHNSON SERVICE,1.0069,0.9127,0,price,all AIM companies
-2023-03-31,JOURNEO,1.5848,0.9127,0,price,all AIM companies
+2023-03-31,JOURNEO,1.5848,0.9127,0,price,all AIM companies|a master adding
 2023-03-31,JUBILEE METALS,0.7027,0.9127,0,price,all AIM companies
 2023-03-31,JUDGES SCIENTIFIC,1.1518,0.9127,0,price,all AIM companies
 2023-03-31,K3 BUSINESS TECHNOLOGY,0.8657,0.9127,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|holder with 25%+
@@ -2804,7 +2800,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,KODAL MINERALS,0.8737,0.9127,0,price,all AIM companies
 2023-03-31,KOOTH,1.0850,0.9127,0,price,all AIM companies
 2023-03-31,KORE POTASH,0.6514,0.9127,0,price,all AIM companies
-2023-03-31,KRM22,0.3929,0.9127,0,price,all AIM companies|a master holding 10%+
+2023-03-31,KRM22,0.3929,0.9127,0,price,all AIM companies|a master adding|a master holding 10%+
 2023-03-31,KROMEK,0.9245,0.9127,0,price,all AIM companies
 2023-03-31,KROPZ,0.5601,0.9127,0,price,all AIM companies
 2023-03-31,LANDORE RESOURCES,0.1456,0.9127,0,price,all AIM companies
@@ -2817,7 +2813,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,LET S EXPLORE,0.5976,0.9127,0,price,all AIM companies
 2023-03-31,LEXINGTON GOLD,0.7433,0.9127,0,price,all AIM companies
 2023-03-31,LIBERTINE,0.2162,0.9127,0,value,all AIM companies|a master holding 10%+
-2023-03-31,LIFESAFE,0.4192,0.9127,0,value,all AIM companies
+2023-03-31,LIFESAFE,0.4192,0.9127,0,value,all AIM companies|a master adding
 2023-03-31,LIGHT SCIENCE TECHNOLOGIES,0.7176,0.9127,0,price,all AIM companies
 2023-03-31,LIKEWISE,0.7804,0.9127,0,price,all AIM companies
 2023-03-31,LIMITLESS EARTH,0.4234,0.9127,0,price,all AIM companies
@@ -2925,9 +2921,9 @@ T,company,bet,index,bid,how,groups
 2023-03-31,PATHFINDER MINERALS,0.6900,0.9127,0,price,all AIM companies
 2023-03-31,PCI PAL,0.9849,0.9127,0,price,all AIM companies
 2023-03-31,PEBBLE BEACH SYSTEMS,1.3951,0.9127,0,price,all AIM companies
-2023-03-31,PEEL HUNT,1.1556,0.9127,0,price,all AIM companies
+2023-03-31,PEEL HUNT,1.1556,0.9127,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-03-31,PELATRO,0.3625,0.9127,0,value,all AIM companies
-2023-03-31,PENNANT INTERNATIONAL,0.7553,0.9127,0,price,all AIM companies|a master holding 10%+
+2023-03-31,PENNANT INTERNATIONAL,0.7553,0.9127,0,price,all AIM companies|a master adding|a master holding 10%+
 2023-03-31,PERSONAL,0.7277,0.9127,0,price,all AIM companies|holder with 25%+
 2023-03-31,PETARDS,0.6685,0.9127,0,price,all AIM companies
 2023-03-31,PETREL RESOURCES,0.9409,0.9127,0,price,all AIM companies
@@ -2938,7 +2934,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,PHSC,1.4936,0.9127,0,price,all AIM companies
 2023-03-31,PHYSIOMICS,0.3262,0.9127,0,price,all AIM companies
 2023-03-31,PIPEHAWK,0.4224,0.9127,0,price,all AIM companies
-2023-03-31,PITTARDS,0.3164,0.9127,0,value,all AIM companies|holder with 25%+
+2023-03-31,PITTARDS,0.3164,0.9127,0,value,all AIM companies|a master adding|holder with 25%+
 2023-03-31,PLANT HEALTH CARE,0.6364,0.9127,0,price,all AIM companies
 2023-03-31,PLEXUS,5.6949,0.9127,0,price,all AIM companies
 2023-03-31,POLAR CAPITAL,0.9345,0.9127,0,price,all AIM companies
@@ -2997,7 +2993,6 @@ T,company,bet,index,bid,how,groups
 2023-03-31,SAN LEON ENERGY,0.5496,0.9127,0,value,all AIM companies
 2023-03-31,SANDERSON DESIGN,0.7745,0.9127,0,price,all AIM companies
 2023-03-31,SAREUM,0.1077,0.9127,0,price,all AIM companies
-2023-03-31,SAVANNAH ENERGY,94.0900,0.9127,0,price,all AIM companies
 2023-03-31,SAVANNAH RESOURCES,1.0320,0.9127,0,price,all AIM companies
 2023-03-31,SCANCELL,0.6082,0.9127,0,price,all AIM companies
 2023-03-31,SCHOLIUM,1.0177,0.9127,0,value,all AIM companies
@@ -3010,10 +3005,10 @@ T,company,bet,index,bid,how,groups
 2023-03-31,SEED INNOVATIONS,1.0716,0.9127,0,price,all AIM companies
 2023-03-31,SEEEN,1.1892,0.9127,0,price,all AIM companies|a master adding|a master holding 10%+|holder with 25%+
 2023-03-31,SEEING MACHINES,0.8204,0.9127,0,price,all AIM companies
-2023-03-31,SERABI GOLD,2.2582,0.9127,0,price,all AIM companies
+2023-03-31,SERABI GOLD,2.2582,0.9127,0,price,all AIM companies|a master adding
 2023-03-31,SERINUS ENERGY,0.5007,0.9127,0,value,all AIM companies
 2023-03-31,SHEARWATER,0.8957,0.9127,0,price,all AIM companies
-2023-03-31,SHIELD THERAPEUTICS,0.3189,0.9127,0,price,all AIM companies|holder with 25%+
+2023-03-31,SHIELD THERAPEUTICS,0.3189,0.9127,0,price,all AIM companies|a master adding|holder with 25%+
 2023-03-31,SHOE ZONE,0.8827,0.9127,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-03-31,SIGMAROC,1.1546,0.9127,0,price,all AIM companies
 2023-03-31,SILVER BULLET DATA SERVICES,2.5522,0.9127,0,value,all AIM companies
@@ -3058,7 +3053,7 @@ T,company,bet,index,bid,how,groups
 2023-03-31,SYNAIRGEN,0.7517,0.9127,0,value,all AIM companies|holder with 25%+
 2023-03-31,SYNECTICS,1.3707,0.9127,0,price,all AIM companies
 2023-03-31,SYNERGIA ENERGY,1.2380,0.9127,0,price,all AIM companies
-2023-03-31,SYSGROUP,1.1942,0.9127,0,price,all AIM companies
+2023-03-31,SYSGROUP,1.1942,0.9127,0,price,all AIM companies|a master adding
 2023-03-31,SYSTEM1,2.4195,0.9127,0,price,all AIM companies
 2023-03-31,T42 IOT TRACKING SOLUTIONS,0.4909,0.9127,0,price,all AIM companies
 2023-03-31,TANDEM,0.7455,0.9127,0,price,all AIM companies
@@ -3231,7 +3226,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,ARROW EXPLORATION CORP,1.1828,1.0133,0,price,all AIM companies
 2023-06-30,ARTEMIS RESOURCES,0.8817,1.0133,0,value,all AIM companies
 2023-06-30,ASCENT RESOURCES,0.0089,1.0133,0,price,all AIM companies
-2023-06-30,ASHTEAD TECHNOLOGY,1.9839,1.0133,0,price,all AIM companies|holder with 25%+
+2023-06-30,ASHTEAD TECHNOLOGY,1.9839,1.0133,0,price,all AIM companies|a master adding|a master adding + worth over £250m|holder with 25%+
 2023-06-30,ASIAMET RESOURCES,0.7007,1.0133,0,price,all AIM companies
 2023-06-30,ATALAYA MINING,1.2826,1.0133,0,value,all AIM companies
 2023-06-30,ATLANTIC LITHIUM,0.7181,1.0133,0,price,all AIM companies|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m|holder with 25%+
@@ -3273,7 +3268,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,BLUE STAR CAPITAL,0.1947,1.0133,0,price,all AIM companies
 2023-06-30,BLUEJAY MINING,0.2629,1.0133,0,price,all AIM companies
 2023-06-30,BOKU INC,1.2697,1.0133,0,price,all AIM companies|a master adding|a master adding + worth over £250m|a master holding 10%+
-2023-06-30,BOOHOO,0.9723,1.0133,0,price,all AIM companies
+2023-06-30,BOOHOO,0.9723,1.0133,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2023-06-30,BORDERS SOUTHERN PETROLEUM,0.9970,1.0133,0,price,all AIM companies
 2023-06-30,BOTSWANA DIAMONDS,0.3063,1.0133,0,price,all AIM companies
 2023-06-30,BOWLEVEN,1.0433,1.0133,0,value,all AIM companies
@@ -3284,7 +3279,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,BRAVEHEART INVESTMENT,0.3196,1.0133,0,price,all AIM companies
 2023-06-30,BRICKABILITY,1.1562,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-06-30,BRIGHTON PIER,0.7095,1.0133,0,value,all AIM companies
-2023-06-30,BROOKS MACDONALD,0.8699,1.0133,0,price,all AIM companies|a master holding 10%+
+2023-06-30,BROOKS MACDONALD,0.8699,1.0133,0,price,all AIM companies|a master adding|a master adding + worth over £250m|a master holding 10%+
 2023-06-30,BROWN N,0.8159,1.0133,0,value,all AIM companies
 2023-06-30,BURFORD CAPITAL,0.9666,1.0133,0,price,all AIM companies
 2023-06-30,BUSHVELD MINERALS,0.4280,1.0133,0,value,all AIM companies
@@ -3297,7 +3292,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,CALNEX SOLUTIONS,0.3637,1.0133,0,price,all AIM companies
 2023-06-30,CAMBRIDGE COGNITION,0.3613,1.0133,0,price,all AIM companies
 2023-06-30,CAMELLIA,0.7209,1.0133,0,price,all AIM companies
-2023-06-30,CAP XX,0.1450,1.0133,0,price,all AIM companies
+2023-06-30,CAP XX,0.1450,1.0133,0,price,all AIM companies|a master adding
 2023-06-30,CAPITAL METALS,1.8370,1.0133,0,price,all AIM companies
 2023-06-30,CASPIAN SUNRISE,0.0090,1.0133,0,price,all AIM companies
 2023-06-30,CATALYST MEDIA,0.5722,1.0133,0,price,all AIM companies|a master adding|a master holding 10%+|holder with 25%+
@@ -3334,13 +3329,13 @@ T,company,bet,index,bid,how,groups
 2023-06-30,CORA GOLD,0.4323,1.0133,0,price,all AIM companies
 2023-06-30,CORAL PRODUCTS,0.9575,1.0133,0,price,all AIM companies
 2023-06-30,CORCEL,0.4106,1.0133,0,price,all AIM companies
-2023-06-30,CORDEL,0.6776,1.0133,0,value,all AIM companies
+2023-06-30,CORDEL,0.6776,1.0133,0,value,all AIM companies|a master adding
 2023-06-30,CORERO NETWORK SECURITY,2.5363,1.0133,0,price,all AIM companies
 2023-06-30,CORNERSTONE FS,3.7039,1.0133,0,price,all AIM companies
 2023-06-30,CORNISH METALS INC,0.4821,1.0133,0,price,all AIM companies|holder with 25%+
 2023-06-30,CORO ENERGY,0.6039,1.0133,0,price,all AIM companies
 2023-06-30,CPPGROUP,0.8539,1.0133,0,value,all AIM companies
-2023-06-30,CRANEWARE,1.5662,1.0133,0,price,all AIM companies
+2023-06-30,CRANEWARE,1.5662,1.0133,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2023-06-30,CRAVEN HOUSE CAPITAL,1.1037,1.0133,0,value,all AIM companies
 2023-06-30,CREO MEDICAL,0.9006,1.0133,0,price,all AIM companies
 2023-06-30,CRIMSON TIDE,1.0162,1.0133,0,price,all AIM companies
@@ -3387,7 +3382,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,EENERGY,1.2619,1.0133,0,price,all AIM companies
 2023-06-30,EKF DIAGNOSTICS,0.8436,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-06-30,ELECO,1.3278,1.0133,0,value,all AIM companies
-2023-06-30,ELIXIRR INTERNATIONAL,1.1143,1.0133,0,price,all AIM companies
+2023-06-30,ELIXIRR INTERNATIONAL,1.1143,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-06-30,EMMERSON,0.4280,1.0133,0,price,all AIM companies
 2023-06-30,EMPIRE METALS,4.0396,1.0133,0,price,all AIM companies
 2023-06-30,EMPRESARIA,0.7260,1.0133,0,price,all AIM companies
@@ -3419,7 +3414,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,FEVERTREE DRINKS,0.8499,1.0133,0,price,all AIM companies
 2023-06-30,FIH,0.9412,1.0133,0,price,all AIM companies
 2023-06-30,FIINU,0.3312,1.0133,0,price,all AIM companies
-2023-06-30,FILTRONIC,4.2189,1.0133,0,price,all AIM companies
+2023-06-30,FILTRONIC,4.2189,1.0133,0,price,all AIM companies|a master adding
 2023-06-30,FINSBURY FOOD,1.0516,1.0133,1,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m
 2023-06-30,FINTEL,1.4617,1.0133,0,price,all AIM companies
 2023-06-30,FIREANGEL SAFETY TECHNOLOGY,7.7536,1.0133,0,value,all AIM companies|a master holding 10%+|3+ holders of 10%+
@@ -3485,7 +3480,6 @@ T,company,bet,index,bid,how,groups
 2023-06-30,HARLAND WOLFF,0.6180,1.0133,1,value,all AIM companies
 2023-06-30,HARVEST MINERALS,0.3349,1.0133,0,price,all AIM companies
 2023-06-30,HAYDALE GRAPHENE INDUSTRIES,0.2643,1.0133,0,price,all AIM companies
-2023-06-30,HEATH SAMUEL SONS,62.8550,1.0133,0,price,all AIM companies
 2023-06-30,HEAVITREE BREWERY,0.8600,1.0133,0,price,all AIM companies
 2023-06-30,HELIOS UNDERWRITING,0.9412,1.0133,0,price,all AIM companies
 2023-06-30,HELIUM ONE GLOBAL,0.1265,1.0133,0,price,all AIM companies
@@ -3514,14 +3508,13 @@ T,company,bet,index,bid,how,groups
 2023-06-30,INFRASTRUCTURE INDIA,0.0780,1.0133,0,value,all AIM companies
 2023-06-30,INGENTA,0.9627,1.0133,0,price,all AIM companies
 2023-06-30,INSIG AI,1.0797,1.0133,0,price,all AIM companies
-2023-06-30,INSPECS,0.4915,1.0133,0,price,all AIM companies
+2023-06-30,INSPECS,0.4915,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-06-30,INSPIRATION HEALTHCARE,0.2940,1.0133,0,price,all AIM companies
 2023-06-30,INSPIRED,0.6995,1.0133,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|holder with 25%+
 2023-06-30,INSPIRIT ENERGY,0.6273,1.0133,0,value,all AIM companies
 2023-06-30,INSTEM,1.1522,1.0133,1,value,all AIM companies
 2023-06-30,INTELLIGENT ULTRASOUND,0.7629,1.0133,0,value,all AIM companies|a master holding 10%+
 2023-06-30,INTERCEDE,2.7489,1.0133,0,price,all AIM companies
-2023-06-30,INTUITIVE INVESTMENTS,84.5944,1.0133,0,value,all AIM companies
 2023-06-30,INVINITY ENERGY SYSTEMS,0.3306,1.0133,0,price,all AIM companies
 2023-06-30,IOFINA,0.5281,1.0133,0,price,all AIM companies
 2023-06-30,IOG,0.1859,1.0133,0,value,all AIM companies|holder with 25%+
@@ -3543,7 +3536,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,JERSEY OIL AND GAS,0.5454,1.0133,0,price,all AIM companies
 2023-06-30,JET2,0.9536,1.0133,0,price,all AIM companies
 2023-06-30,JOHNSON SERVICE,1.4404,1.0133,0,price,all AIM companies|a master adding|a master adding + worth over £250m
-2023-06-30,JOURNEO,1.3018,1.0133,0,price,all AIM companies
+2023-06-30,JOURNEO,1.3018,1.0133,0,price,all AIM companies|a master adding
 2023-06-30,JUBILEE METALS,0.8390,1.0133,0,price,all AIM companies
 2023-06-30,JUDGES SCIENTIFIC,1.0894,1.0133,0,price,all AIM companies
 2023-06-30,K3 BUSINESS TECHNOLOGY,0.7132,1.0133,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m|holder with 25%+
@@ -3576,10 +3569,9 @@ T,company,bet,index,bid,how,groups
 2023-06-30,LET S EXPLORE,0.9571,1.0133,0,price,all AIM companies
 2023-06-30,LEXINGTON GOLD,0.6140,1.0133,0,price,all AIM companies
 2023-06-30,LIBERTINE,0.1884,1.0133,0,value,all AIM companies|a master holding 10%+
-2023-06-30,LIFESAFE,0.4850,1.0133,0,value,all AIM companies
+2023-06-30,LIFESAFE,0.4850,1.0133,0,value,all AIM companies|a master adding
 2023-06-30,LIGHT SCIENCE TECHNOLOGIES,2.6162,1.0133,0,price,all AIM companies
 2023-06-30,LIKEWISE,0.6823,1.0133,0,price,all AIM companies
-2023-06-30,LIMITLESS EARTH,37.6360,1.0133,0,price,all AIM companies
 2023-06-30,LITIGATION CAPITAL MANAGEMENT,1.2737,1.0133,0,price,all AIM companies
 2023-06-30,LIVE COMPANY,0.1642,1.0133,0,value,all AIM companies|a master adding
 2023-06-30,LIVERMORE INVESTMENTS,0.9641,1.0133,0,price,all AIM companies
@@ -3685,7 +3677,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,PATHFINDER MINERALS,0.6900,1.0133,0,price,all AIM companies
 2023-06-30,PCI PAL,1.1784,1.0133,0,price,all AIM companies
 2023-06-30,PEBBLE BEACH SYSTEMS,1.7138,1.0133,0,price,all AIM companies
-2023-06-30,PEEL HUNT,1.1727,1.0133,0,price,all AIM companies
+2023-06-30,PEEL HUNT,1.1727,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-06-30,PELATRO,0.2195,1.0133,0,value,all AIM companies
 2023-06-30,PENNANT INTERNATIONAL,0.6496,1.0133,0,price,all AIM companies|a master adding|a master holding 10%+
 2023-06-30,PERSONAL,0.8057,1.0133,0,price,all AIM companies|holder with 25%+
@@ -3698,7 +3690,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,PHSC,1.8832,1.0133,0,price,all AIM companies
 2023-06-30,PHYSIOMICS,1.1580,1.0133,0,price,all AIM companies
 2023-06-30,PIPEHAWK,0.6152,1.0133,0,price,all AIM companies
-2023-06-30,PITTARDS,0.9409,1.0133,0,value,all AIM companies|3+ holders of 10%+|holder with 25%+
+2023-06-30,PITTARDS,0.9409,1.0133,0,value,all AIM companies|a master adding|3+ holders of 10%+|holder with 25%+
 2023-06-30,PLANT HEALTH CARE,0.7303,1.0133,0,price,all AIM companies
 2023-06-30,PLEXUS,4.6205,1.0133,0,price,all AIM companies
 2023-06-30,POLAR CAPITAL,1.0565,1.0133,0,price,all AIM companies
@@ -3769,10 +3761,10 @@ T,company,bet,index,bid,how,groups
 2023-06-30,SEED INNOVATIONS,0.8969,1.0133,0,price,all AIM companies
 2023-06-30,SEEEN,1.0193,1.0133,0,price,all AIM companies|a master adding|a master holding 10%+|holder with 25%+
 2023-06-30,SEEING MACHINES,0.7638,1.0133,0,price,all AIM companies
-2023-06-30,SERABI GOLD,2.4065,1.0133,0,price,all AIM companies
+2023-06-30,SERABI GOLD,2.4065,1.0133,0,price,all AIM companies|a master adding
 2023-06-30,SERINUS ENERGY,0.4314,1.0133,0,value,all AIM companies
 2023-06-30,SHEARWATER,0.7308,1.0133,0,price,all AIM companies
-2023-06-30,SHIELD THERAPEUTICS,0.2084,1.0133,0,price,all AIM companies|holder with 25%+
+2023-06-30,SHIELD THERAPEUTICS,0.2084,1.0133,0,price,all AIM companies|a master adding|holder with 25%+
 2023-06-30,SHOE ZONE,0.5352,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m|holder with 25%+
 2023-06-30,SIGMAROC,1.1140,1.0133,0,price,all AIM companies
 2023-06-30,SILVER BULLET DATA SERVICES,3.0189,1.0133,0,value,all AIM companies
@@ -3814,7 +3806,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,SYNAIRGEN,0.4543,1.0133,0,value,all AIM companies|holder with 25%+
 2023-06-30,SYNECTICS,1.6939,1.0133,0,price,all AIM companies
 2023-06-30,SYNERGIA ENERGY,0.9785,1.0133,0,price,all AIM companies
-2023-06-30,SYSGROUP,1.0454,1.0133,0,price,all AIM companies|a master holding 10%+|3+ holders of 10%+|holder with 25%+
+2023-06-30,SYSGROUP,1.0454,1.0133,0,price,all AIM companies|a master adding|a master holding 10%+|3+ holders of 10%+|holder with 25%+
 2023-06-30,SYSTEM1,3.0579,1.0133,0,price,all AIM companies
 2023-06-30,T42 IOT TRACKING SOLUTIONS,1.0753,1.0133,0,price,all AIM companies
 2023-06-30,TANDEM,0.7111,1.0133,0,price,all AIM companies
@@ -3896,7 +3888,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,WANDISCO,0.0366,1.0133,0,price,all AIM companies
 2023-06-30,WARPAINT LONDON,2.1274,1.0133,0,price,all AIM companies
 2023-06-30,WATER INTELLIGENCE,0.9409,1.0133,0,price,all AIM companies
-2023-06-30,WATKIN JONES,0.5722,1.0133,0,price,all AIM companies|a master holding 10%+
+2023-06-30,WATKIN JONES,0.5722,1.0133,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-06-30,WEBIS,0.9055,1.0133,0,value,all AIM companies
 2023-06-30,WEISS KOREA OPPORTUNITY FUND,0.8677,1.0133,0,value,all AIM companies
 2023-06-30,WESTMINSTER,1.3984,1.0133,0,value,all AIM companies
@@ -3918,7 +3910,7 @@ T,company,bet,index,bid,how,groups
 2023-06-30,YU,2.6108,1.0133,0,price,all AIM companies
 2023-06-30,ZAMBEEF PRODUCTS,0.8656,1.0133,0,price,all AIM companies
 2023-06-30,ZANAGA IRON ORE COMPANY,0.6166,1.0133,0,price,all AIM companies|holder with 25%+
-2023-06-30,ZENOVA,0.3908,1.0133,0,price,all AIM companies
+2023-06-30,ZENOVA,0.3908,1.0133,0,price,all AIM companies|a master adding
 2023-06-30,ZEPHYR ENERGY,1.3460,1.0133,0,price,all AIM companies
 2023-06-30,ZINC MEDIA,0.9083,1.0133,0,price,all AIM companies
 2023-06-30,ZINNWALD LITHIUM,0.7712,1.0133,0,value,all AIM companies|holder with 25%+
@@ -3994,7 +3986,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,AURRIGO INTERNATIONAL,0.4944,1.0267,0,price,all AIM companies|a master holding 10%+
 2023-09-30,AUTINS,0.7904,1.0267,0,price,all AIM companies
 2023-09-30,AVACTA,0.3558,1.0267,0,price,all AIM companies
-2023-09-30,AVINGTRANS,0.9522,1.0267,0,price,all AIM companies
+2023-09-30,AVINGTRANS,0.9522,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
 2023-09-30,B P MARSH PARTNERS,1.3392,1.0267,0,price,all AIM companies|holder with 25%+
 2023-09-30,B90,0.7276,1.0267,0,price,all AIM companies
 2023-09-30,BANGO,0.5718,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m
@@ -4034,7 +4026,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,BRAVEHEART INVESTMENT,0.3807,1.0267,0,price,all AIM companies
 2023-09-30,BRICKABILITY,1.2322,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m
 2023-09-30,BRIGHTON PIER,0.7978,1.0267,0,value,all AIM companies
-2023-09-30,BROOKS MACDONALD,1.0742,1.0267,0,price,all AIM companies|a master holding 10%+|3+ holders of 10%+
+2023-09-30,BROOKS MACDONALD,1.0742,1.0267,0,price,all AIM companies|a master adding|a master adding + worth over £250m|a master holding 10%+|3+ holders of 10%+
 2023-09-30,BROWN N,1.1581,1.0267,0,value,all AIM companies
 2023-09-30,BURFORD CAPITAL,0.8087,1.0267,0,price,all AIM companies
 2023-09-30,BUSHVELD MINERALS,0.4053,1.0267,0,value,all AIM companies
@@ -4049,7 +4041,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,CAMBRIDGE COGNITION,0.4738,1.0267,0,price,all AIM companies
 2023-09-30,CAMBRIDGE NUTRITIONAL SCIENCES,1.7407,1.0267,0,price,all AIM companies
 2023-09-30,CAMELLIA,0.8953,1.0267,0,price,all AIM companies
-2023-09-30,CAP XX,0.1098,1.0267,0,price,all AIM companies
+2023-09-30,CAP XX,0.1098,1.0267,0,price,all AIM companies|a master adding
 2023-09-30,CAPITAL METALS,1.3602,1.0267,0,price,all AIM companies
 2023-09-30,CASPIAN SUNRISE,0.9830,1.0267,0,price,all AIM companies
 2023-09-30,CATALYST MEDIA,0.7219,1.0267,0,price,all AIM companies|a master holding 10%+|holder with 25%+
@@ -4087,13 +4079,13 @@ T,company,bet,index,bid,how,groups
 2023-09-30,CORA GOLD,1.1521,1.0267,0,price,all AIM companies
 2023-09-30,CORAL PRODUCTS,0.5681,1.0267,0,price,all AIM companies
 2023-09-30,CORCEL,0.1978,1.0267,0,price,all AIM companies
-2023-09-30,CORDEL,1.0757,1.0267,0,value,all AIM companies
+2023-09-30,CORDEL,1.0757,1.0267,0,value,all AIM companies|a master adding
 2023-09-30,CORERO NETWORK SECURITY,2.3523,1.0267,0,price,all AIM companies
 2023-09-30,CORNERSTONE FS,2.3445,1.0267,0,price,all AIM companies
 2023-09-30,CORNISH METALS INC,0.5558,1.0267,0,price,all AIM companies|holder with 25%+
 2023-09-30,CORO ENERGY,0.1493,1.0267,0,price,all AIM companies
 2023-09-30,CPPGROUP,0.9284,1.0267,0,value,all AIM companies
-2023-09-30,CRANEWARE,1.2347,1.0267,0,price,all AIM companies
+2023-09-30,CRANEWARE,1.2347,1.0267,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2023-09-30,CRAVEN HOUSE CAPITAL,1.1864,1.0267,0,value,all AIM companies
 2023-09-30,CREO MEDICAL,0.6725,1.0267,0,price,all AIM companies
 2023-09-30,CRIMSON TIDE,0.6990,1.0267,1,price,all AIM companies
@@ -4107,7 +4099,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,D4T4 SOLUTIONS,1.5109,1.0267,0,price,all AIM companies
 2023-09-30,DCI ADVISORS,0.9605,1.0267,0,price,all AIM companies
 2023-09-30,DEKEL AGRI VISION,0.4704,1.0267,0,price,all AIM companies
-2023-09-30,DELTEX MEDICAL,1.5100,1.0267,0,value,all AIM companies
+2023-09-30,DELTEX MEDICAL,1.5100,1.0267,0,value,all AIM companies|a master adding
 2023-09-30,DELTIC ENERGY,0.1883,1.0267,0,value,all AIM companies
 2023-09-30,DESTINY PHARMA,0.0469,1.0267,0,value,all AIM companies
 2023-09-30,DEVOLVER DIGITAL INC,1.2167,1.0267,0,value,all AIM companies
@@ -4138,7 +4130,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,EENERGY,1.1623,1.0267,0,price,all AIM companies
 2023-09-30,EKF DIAGNOSTICS,1.0590,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-09-30,ELECO,1.4647,1.0267,0,value,all AIM companies
-2023-09-30,ELIXIRR INTERNATIONAL,1.0744,1.0267,0,price,all AIM companies
+2023-09-30,ELIXIRR INTERNATIONAL,1.0744,1.0267,0,price,all AIM companies|a master adding|a master adding + worth over £250m
 2023-09-30,EMMERSON,0.8171,1.0267,0,price,all AIM companies
 2023-09-30,EMPIRE METALS,1.5995,1.0267,0,price,all AIM companies
 2023-09-30,EMPRESARIA,0.8017,1.0267,0,price,all AIM companies
@@ -4234,7 +4226,6 @@ T,company,bet,index,bid,how,groups
 2023-09-30,HARLAND WOLFF,0.6163,1.0267,1,value,all AIM companies
 2023-09-30,HARVEST MINERALS,0.6145,1.0267,0,price,all AIM companies
 2023-09-30,HAYDALE GRAPHENE INDUSTRIES,0.5943,1.0267,0,price,all AIM companies
-2023-09-30,HEATH SAMUEL SONS,102.5883,1.0267,0,price,all AIM companies
 2023-09-30,HEAVITREE BREWERY,0.9411,1.0267,0,price,all AIM companies
 2023-09-30,HELIOS UNDERWRITING,1.5059,1.0267,0,price,all AIM companies
 2023-09-30,HELIUM ONE GLOBAL,0.1750,1.0267,0,price,all AIM companies
@@ -4289,7 +4280,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,JERSEY OIL AND GAS,0.2574,1.0267,0,price,all AIM companies
 2023-09-30,JET2,1.1969,1.0267,0,price,all AIM companies
 2023-09-30,JOHNSON SERVICE,1.1089,1.0267,0,price,all AIM companies|a master adding|a master adding + worth over £250m
-2023-09-30,JOURNEO,1.1566,1.0267,0,price,all AIM companies
+2023-09-30,JOURNEO,1.1566,1.0267,0,price,all AIM companies|a master adding
 2023-09-30,JUBILEE METALS,0.6415,1.0267,0,price,all AIM companies
 2023-09-30,JUDGES SCIENTIFIC,1.0336,1.0267,0,price,all AIM companies
 2023-09-30,K3 BUSINESS TECHNOLOGY,0.5932,1.0267,0,value,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m|holder with 25%+
@@ -4356,7 +4347,6 @@ T,company,bet,index,bid,how,groups
 2023-09-30,METALS ONE,0.1238,1.0267,0,price,all AIM companies
 2023-09-30,MICHELMERSH BRICK,1.0094,1.0267,0,price,all AIM companies
 2023-09-30,MICROLISE,0.9615,1.0267,0,price,all AIM companies
-2023-09-30,MICROSAIC SYSTEMS,181.5937,1.0267,0,value,all AIM companies
 2023-09-30,MIDWICH,0.7582,1.0267,0,price,all AIM companies|a master holding 10%+|3+ holders of 10%+
 2023-09-30,MINCON,0.4497,1.0267,0,price,all AIM companies
 2023-09-30,MIND GYM,0.3580,1.0267,0,price,all AIM companies
@@ -4508,7 +4498,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,SERABI GOLD,2.6807,1.0267,0,price,all AIM companies
 2023-09-30,SERINUS ENERGY,1.5923,1.0267,0,value,all AIM companies
 2023-09-30,SHEARWATER,0.8413,1.0267,0,price,all AIM companies
-2023-09-30,SHIELD THERAPEUTICS,0.5483,1.0267,0,price,all AIM companies|holder with 25%+
+2023-09-30,SHIELD THERAPEUTICS,0.5483,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|holder with 25%+
 2023-09-30,SHOE ZONE,0.7226,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|3+ holders of 10%+|3+ holders of 10%+ + worth £50m-£250m|holder with 25%+
 2023-09-30,SHUKA MINERALS,0.8025,1.0267,0,price,all AIM companies|holder with 25%+
 2023-09-30,SIGMAROC,1.2343,1.0267,0,price,all AIM companies
@@ -4549,7 +4539,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,SYNAIRGEN,0.4370,1.0267,0,value,all AIM companies|holder with 25%+
 2023-09-30,SYNECTICS,2.2588,1.0267,0,price,all AIM companies
 2023-09-30,SYNERGIA ENERGY,0.6349,1.0267,0,price,all AIM companies
-2023-09-30,SYSGROUP,1.0168,1.0267,0,price,all AIM companies|a master holding 10%+|3+ holders of 10%+|holder with 25%+
+2023-09-30,SYSGROUP,1.0168,1.0267,0,price,all AIM companies|a master adding|a master holding 10%+|3+ holders of 10%+|holder with 25%+
 2023-09-30,SYSTEM1,3.0199,1.0267,0,price,all AIM companies
 2023-09-30,T42 IOT TRACKING SOLUTIONS,1.1291,1.0267,0,price,all AIM companies
 2023-09-30,TAN DELTA SYSTEMS,0.9974,1.0267,0,price,all AIM companies
@@ -4631,7 +4621,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,WANDISCO,0.4813,1.0267,0,price,all AIM companies
 2023-09-30,WARPAINT LONDON,1.6763,1.0267,0,price,all AIM companies
 2023-09-30,WATER INTELLIGENCE,1.0899,1.0267,0,price,all AIM companies
-2023-09-30,WATKIN JONES,0.6808,1.0267,0,price,all AIM companies|a master holding 10%+
+2023-09-30,WATKIN JONES,0.6808,1.0267,0,price,all AIM companies|a master adding|a master adding + worth £50m-£250m|a master holding 10%+
 2023-09-30,WEBIS,0.4539,1.0267,0,value,all AIM companies
 2023-09-30,WEISS KOREA OPPORTUNITY FUND,0.9292,1.0267,0,value,all AIM companies
 2023-09-30,WESTMINSTER,1.5419,1.0267,0,value,all AIM companies
@@ -4652,7 +4642,7 @@ T,company,bet,index,bid,how,groups
 2023-09-30,YU,1.1316,1.0267,0,price,all AIM companies
 2023-09-30,ZAMBEEF PRODUCTS,0.7749,1.0267,0,price,all AIM companies
 2023-09-30,ZANAGA IRON ORE COMPANY,0.4961,1.0267,0,price,all AIM companies|holder with 25%+
-2023-09-30,ZENOVA,0.1585,1.0267,0,price,all AIM companies
+2023-09-30,ZENOVA,0.1585,1.0267,0,price,all AIM companies|a master adding
 2023-09-30,ZEPHYR ENERGY,1.0977,1.0267,0,price,all AIM companies
 2023-09-30,ZINC MEDIA,0.6764,1.0267,0,price,all AIM companies|a master holding 10%+|holder with 25%+
 2023-09-30,ZINNWALD LITHIUM,0.8840,1.0267,0,value,all AIM companies|holder with 25%+

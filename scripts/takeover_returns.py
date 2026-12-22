@@ -123,6 +123,8 @@ def main():
                     r = last_price(s, T, end, c, months); how = "last price"
             if r is None and cap0:
                 r, how = exit_value(c, mon, end, cap0, b, months, offers)
+            if r is not None and r > 9:
+                r, how = None, "suspect price data (over 10x in a year)"
             if r is None or ix is None:
                 if how:
                     missing[how] = missing.get(how, 0) + 1
