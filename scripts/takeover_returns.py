@@ -103,6 +103,7 @@ def main():
         by_name.setdefault(t.norm(x["issuer"]), x["tidm"].rstrip(".") + ".L")
     ft.series("^FTAI")
     res = {g: [] for g in GROUPS}
+    rows = []
     for T in t.quarter_ends(a.lo, a.hi):
         mon = T[:7]
         end = (dt.date.fromisoformat(T) + dt.timedelta(days=365)).isoformat()
@@ -133,6 +134,8 @@ def main():
             for g, fn in GROUPS.items():
                 if fn(f):
                     res[g].append((bet, 1 + ix, got_bid, how))
+            rows.append(dict(T=T, company=c, bet=f"{bet:.4f}", index=f"{1+ix:.4f}", bid=int(got_bid), how=how,
+                             groups="|".join(g for g, fn in GROUPS.items() if fn(f))))
     lines = [f"# Would buying them have made money? ({dt.date.today()})", "",
              f"£1,000 in every AIM company in the group at each quarter-end, {a.lo} to {a.hi}, held 12 months, "
              f"3% cost in and out. Includes companies that were later taken over or went bust.", "",
@@ -155,6 +158,8 @@ def main():
     lines += ["", f"{n_last} bets used the last traded price of a company that left the market. {n_val} of {len(res['all AIM companies'])} bets used company value (no share price left). "
               "Dividends are left out of those. The same company counts once per quarter it qualifies, so bets overlap. "
               "Personal research, not investment advice."]
+    with (R / "results" / f"takeover-bets-{a.lo[:4]}.csv").open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     (R / "results" / "takeover-returns.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
