@@ -6,11 +6,11 @@ takeover_study.py, using only notices up to T) and hold 12 months; 3% cost in an
 Price: Yahoo adjusted close when Yahoo still lists the share. Otherwise (taken over, delisted,
 bust) the change in company value from the LSE monthly lists, up to the month it left the
 market: a company bought out at 40p was worth about 40p a share in its last month, a company
-that went bust was worth next to nothing. Company values stop after Dec 2024, so T must be
-before Jan 2024. Value changes also count new shares issued, which flatters a little.
+that went bust was worth next to nothing. Company values stop after Dec 2024, so after 2023 only shares
+with a Yahoo price count (for ones that left the market, the last traded price). Value changes also count new shares issued, which flatters a little.
 Writes results/takeover-returns.md. Personal research, not investment advice.
 """
-import argparse, csv, datetime as dt, statistics as st, sys
+import argparse, bisect, csv, datetime as dt, statistics as st, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import takeover_study as t, fair_test as ft
@@ -20,6 +20,7 @@ GROUPS = {
     "all AIM companies": lambda f: True,
     "a master adding": lambda f: f["master adding in last year"],
     "a master adding + worth £50m-£250m": lambda f: f["master adding in last year"] and f["worth £50m-£250m"],
+    "a master adding + worth over £250m": lambda f: f["master adding in last year"] and f["worth over £250m"],
     "a master holding 10%+": lambda f: f["master with 10%+"],
     "3+ holders of 10%+": lambda f: f["3+ holders of 10%+"],
     "3+ holders of 10%+ + worth £50m-£250m": lambda f: f["3+ holders of 10%+"] and f["worth £50m-£250m"],
@@ -29,6 +30,21 @@ GROUPS = {
 def add_months(month, n):
     y, m = int(month[:4]), int(month[5:7]) + n
     return f"{y + (m - 1) // 12}-{(m - 1) % 12 + 1:02d}"
+
+def last_price(sym, T, end, c, months):
+    """For a share that stopped trading before `end` because the company left the market
+    (taken over, delisted, bust): return to its last traded price."""
+    sr = ft.series(sym)
+    if not sr:
+        return None
+    ds, ps = sr
+    i = bisect.bisect_right(ds, T)
+    if i >= len(ds) or ds[-1] >= end or ps[i] <= 0 or len(ds) - i < 5:
+        return None
+    gone = add_months(ds[-1][:7], 2)
+    if gone > max(months) or c in months.get(gone, {}):
+        return None  # still listed: price history is just short, skip
+    return ps[-1] / ps[i] - 1
 
 def main():
     ap = argparse.ArgumentParser()
@@ -58,7 +74,9 @@ def main():
             s = sym.get(isin_of.get(c, ""))
             if s:
                 r = ft.ret(s, T, 365); how = "price"
-            if r is None and cap0:
+                if r is None:
+                    r = last_price(s, T, end, c, months); how = "last price"
+            if r is None and cap0 and end[:7] <= "2024-12":  # real company values stop after Dec 2024
                 last = None
                 for k in range(1, 13):
                     mm = add_months(mon, k)
@@ -88,7 +106,8 @@ def main():
                      f"£{st.mean(x[1] for x in v)*1000:,.0f} | {sum(x[0] > x[1] for x in v)/len(v):.0%} | "
                      f"{sum(b < 0.5 for b in bets)/len(v):.0%} | {sum(x[2] for x in v)/len(v):.0%} |")
     n_val = sum(x[3] == "value" for x in res["all AIM companies"])
-    lines += ["", f"{n_val} of {len(res['all AIM companies'])} bets used company value (no share price left). "
+    n_last = sum(x[3] == "last price" for x in res["all AIM companies"])
+    lines += ["", f"{n_last} bets used the last traded price of a company that left the market. {n_val} of {len(res['all AIM companies'])} bets used company value (no share price left). "
               "Dividends are left out of those. The same company counts once per quarter it qualifies, so bets overlap. "
               "Personal research, not investment advice."]
     (R / "results" / "takeover-returns.md").write_text("\n".join(lines) + "\n")
