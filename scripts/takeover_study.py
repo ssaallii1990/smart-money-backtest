@@ -51,8 +51,11 @@ def build():
         if "OFD" in b["codes"] or "SOA" in b["codes"]:
             bids[norm(b["company"])] = b["first_seen"]
     months = defaultdict(dict)  # month -> company -> (market, mcap)
-    for r in load(R / "data" / "lse" / "monthly.csv"):
-        months[r["month"]][norm(r["company"])] = (r["market"], fnum(r["mcap_m"]))
+    last_cap = {}  # carry each company's last published value forward (the LSE stopped after Dec 2024)
+    for r in sorted(load(R / "data" / "lse" / "monthly.csv"), key=lambda r: r["month"]):
+        c, cap = norm(r["company"]), fnum(r["mcap_m"])
+        if cap is not None: last_cap[c] = cap
+        months[r["month"]][c] = (r["market"], cap if cap is not None else last_cap.get(c))
     return ms, hold, dirs, bids, months
 
 def master_tier(holder, ms):
