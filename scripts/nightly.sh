@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # The nightly run (scheduled for 00:01 UK). Reads the last few days of notices, rescores, saves to GitHub.
-# Usage: scripts/nightly.sh            (safe to re-run: notices already read are skipped)
+# Usage: [WATCH="TKR1,TKR2"] scripts/nightly.sh   (safe to re-run: notices already read are skipped)
 set -u
 cd "$(dirname "$0")/.."
 today=$(TZ=Europe/London date +%F); from=$(date -d "$today -4 days" +%F)
@@ -10,9 +10,11 @@ python3 scripts/rns_directors.py "$from" "$today"
 python3 scripts/rns_bids.py 2021-06-01 "$today"
 python3 scripts/signals.py --asof "$today" --days 90
 python3 scripts/takeover_study.py --from 2022-12-31 --to 2025-12-31 > /dev/null
+yday=$(date -d "$today -1 day" +%F)
+python3 scripts/daily_brief.py --date "$yday" ${WATCH:+--watch "$WATCH"}   # WATCH = private tickers, printed only
 for f in data/rns/months_done.txt data/rns/months_done_directors.txt; do touch "$f"; done
 git add data/rns/holdings.csv data/rns/directors.csv data/rns/bids.csv data/rns/bid_targets.csv \
-        results/signals-"$today".csv results/takeover-study.md results/takeover-watch.csv
+        results/signals-"$today".csv results/daily-"$yday".md results/takeover-study.md results/takeover-watch.csv
 git -c user.name="$(git config user.name || echo Claude)" -c user.email="$(git config user.email || echo noreply@anthropic.com)" \
     commit -q -m "Nightly run $today
 

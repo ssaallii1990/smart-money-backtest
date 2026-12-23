@@ -1,4 +1,4 @@
-# Takeover study (2026-12-22)
+# Takeover study (2026-12-23)
 
 Every AIM company at every quarter-end from 2022-12-31 to 2025-12-31: 8,952 company-quarters. A bid (possible-offer statement or scheme) came within 12 months in 390 of them: **4.4%**, the base rate.
 
@@ -32,7 +32,7 @@ Strongest pairs (at least 40 company-quarters):
 | 3+ holders adding in last year + master adding in last year | 503 | 52 (10.3%) | 2.4x |
 | 2+ holders adding in last year + master adding in last year | 877 | 87 (9.9%) | 2.3x |
 
-## Today: AIM companies showing the stronger patterns (207)
+## Today: AIM companies showing the stronger patterns (210)
 
 Strong = at least 1.5x the base rate and at least 5 past bids. Top 25 of results/takeover-watch.csv:
 
@@ -42,6 +42,7 @@ Strong = at least 1.5x the base rate and at least 5 past bids. Top 25 of results
 | Frp Advisory | 3 | 5.7 | master adding in last year; worth over £250m; 3+ holders adding in last year |
 | Rws | 3 | 5.7 | master adding in last year; worth over £250m; 3+ holders adding in last year |
 | Advancedadvt | 3 | 5.6 | master adding in last year; 3+ holders of 10%+; 3+ holders adding in last year |
+| Angling Direct | 3 | 5.6 | master adding in last year; 3+ holders of 10%+; 3+ holders adding in last year |
 | Cambridge Cognition | 3 | 5.6 | master adding in last year; 3+ holders of 10%+; 3+ holders adding in last year |
 | Dillistone | 3 | 5.6 | master adding in last year; 3+ holders of 10%+; 3+ holders adding in last year |
 | Eenergy | 3 | 5.6 | master adding in last year; 3+ holders of 10%+; 3+ holders adding in last year |
@@ -62,6 +63,5 @@ Strong = at least 1.5x the base rate and at least 5 past bids. Top 25 of results
 | Journeo | 2 | 4.1 | master adding in last year; 3+ holders of 10%+ |
 | M C Saatchi | 2 | 4.1 | master adding in last year; 3+ holders of 10%+ |
 | Sysgroup | 2 | 4.1 | master adding in last year; 3+ holders of 10%+ |
-| Tribal | 2 | 4.1 | master adding in last year; 3+ holders of 10%+ |
 
 Most companies on this list will NOT get a bid; the table above says how often one came in the past. Company values after Dec 2024 are the last published value (the LSE stopped publishing them). Personal research, not investment advice.
