@@ -1,4 +1,4 @@
-# Takeover study (2026-12-23)
+# Takeover study (2026-12-25)
 
 Every AIM company at every quarter-end from 2022-12-31 to 2025-12-31: 8,952 company-quarters. A bid (possible-offer statement or scheme) came within 12 months in 390 of them: **4.4%**, the base rate.
 
@@ -32,7 +32,7 @@ Strongest pairs (at least 40 company-quarters):
 | 3+ holders adding in last year + master adding in last year | 503 | 52 (10.3%) | 2.4x |
 | 2+ holders adding in last year + master adding in last year | 877 | 87 (9.9%) | 2.3x |
 
-## Today: AIM companies showing the stronger patterns (210)
+## Today: AIM companies showing the stronger patterns (212)
 
 Strong = at least 1.5x the base rate and at least 5 past bids. Top 25 of results/takeover-watch.csv:
 
