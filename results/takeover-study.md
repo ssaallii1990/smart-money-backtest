@@ -1,4 +1,4 @@
-# Takeover study (2026-12-25)
+# Takeover study (2026-12-26)
 
 Every AIM company at every quarter-end from 2022-12-31 to 2025-12-31: 8,952 company-quarters. A bid (possible-offer statement or scheme) came within 12 months in 390 of them: **4.4%**, the base rate.
 
