@@ -17,7 +17,7 @@ OUT = R / "data" / "rns" / "directors.csv"
 FIELDS = ["published", "issuer", "isin", "person", "role", "action", "nature", "price_gbp", "volume",
           "value_gbp", "traded_on", "place", "aim", "url"]
 OTHER = r"BAYE|sharesave|employee|exercis|grant|award|vest|option|share incentive|SIP|LTIP|plan|scheme|dividend|reinvest|transfer|gift|" \
-        r"to cover|satisfy|tax|matching|partnership|free shares|bonus|conversion|subscription for|nil cost|nil-cost|lapse"
+        r"to cover|satisfy|tax|no change in beneficial|matching|partnership|free shares|bonus|conversion|subscription for|nil cost|nil-cost|lapse"
 
 def action_of(nature):
     n = nature.lower()
@@ -39,6 +39,32 @@ def price_gbp(s):
         v /= 100
     return round(v, 6)
 
+def price_and_volume(nums):
+    """Price/volume pairs from the "Price(s) and volume(s)" box. A notice often lists several
+    purchases (e.g. six lines on 20-21 July 2026 for ProService); add them all up and return the
+    average price and total volume. Before 2026-12-29 only the first line was read."""
+    # A price must carry a currency mark (£, GBP, p, pence); its volume is the next plain number.
+    # Plain numbers in between (line numbers, dates, a "total" column) are skipped.
+    marked = lambda s: re.search(r"£|GBP|GBX|\$|€|\d\s*(?:p\b|pence|GBp)", s, re.I)
+    pairs, price = [], None
+    for s in nums:
+        if marked(s):
+            price = price_gbp(s)
+            if price == "":
+                return "", ""                       # not in pounds
+        elif price is not None:
+            try: v = int(float(s.replace(",", "").strip()))
+            except ValueError: v = 0
+            if v:
+                pairs.append((price, v)); price = None
+    if not pairs:                                   # no marked prices: read as before (first two numbers)
+        p = price_gbp(nums[0]) if nums else ""
+        try: v = int(float(re.sub(r"[^\d.]", "", nums[1]))) if len(nums) > 1 else ""
+        except ValueError: v = ""
+        return p, v
+    vol = sum(v for _, v in pairs)
+    return round(sum(p * v for p, v in pairs) / vol, 6), vol
+
 def parse(t):
     person = grab(r"Details of the persons? discharging managerial responsibilit.{0,80}?Name\s*:?\s*(.*?)\s*(?:\d\.?\s*)?Reason for the notification", t)
     role = grab(r"Position/status\s*:?\s*(.*?)\s*(?:b\)\s*)?Initial notification", t)
@@ -47,11 +73,7 @@ def parse(t):
     pv = grab(r"Price\(s\) and volume\(s\)\s*(.*?)\s*(?:[a-h]\)\s*)?Aggregated", t)
     pv = re.sub(r"Price\(s\)(?: per share)?|Volume\(s\)|Partnership Shares", " ", pv, flags=re.I).strip()
     nums = re.findall(r"(?:£|GBP|US\$|\$|€)?\s*\d[\d,]*(?:\.\d+)?\s*(?:p\b|pence|GBp)?", pv)
-    price = price_gbp(nums[0]) if nums else ""
-    vol = ""
-    if len(nums) > 1:
-        try: vol = int(float(re.sub(r"[^\d.]", "", nums[1])))
-        except ValueError: pass
+    price, vol = price_and_volume(nums)
     when = grab(r"Date of (?:the )?transactions?\s*:?\s*(.*?)\s*(?:[a-h]\)\s*)?Place", t)
     place = grab(r"Place of (?:the )?transactions?\s*:?\s*(.*?)\s*(?:This information is provided|END\b|-end-|Notes|For further|Name of (?:the )?officer|Contacts?:|$)", t)[:80]
     aim = "yes" if re.search(r"\bAIM\b|AIMX", place) else ("no" if re.search(r"XLON|Main Market", place, re.I) else "")
