@@ -1,5 +1,5 @@
 """One-off repair (2026-12-29): notices listing several purchases or sales were read from the
-first line only (e.g. ProService, 20-21 July 2026: £3,455 recorded, £14,068 actually bought).
+first line only (e.g. an IMI notice recorded as £31 instead of £313,880).
 Re-reads every buy and sell notice with the fixed parser and updates price, volume, value and
 action. Safe to re-run: notices already fetched come from data/rns/cache.
 Usage: python3 scripts/fix_director_values.py"""

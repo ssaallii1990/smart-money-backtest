@@ -39,9 +39,9 @@ def price_gbp(s):
         v /= 100
     return round(v, 6)
 
-def price_and_volume(nums):
+def price_and_volume(nums, pence_header=False):
     """Price/volume pairs from the "Price(s) and volume(s)" box. A notice often lists several
-    purchases (e.g. six lines on 20-21 July 2026 for ProService); add them all up and return the
+    purchases (one IMI notice was read as £31 instead of £313,880); add them all up and return the
     average price and total volume. Before 2026-12-29 only the first line was read."""
     # A price must carry a currency mark (£, GBP, p, pence); its volume is the next plain number.
     # Plain numbers in between (line numbers, dates, a "total" column) are skipped.
@@ -57,6 +57,11 @@ def price_and_volume(nums):
             except ValueError: v = 0
             if v:
                 pairs.append((price, v)); price = None
+    if not pairs and pence_header:                  # unit only in the heading, e.g. "Price(s) (p)": price, volume, price, volume...
+        for i in range(0, len(nums) - 1, 2):
+            try: p, v = float(nums[i].replace(",", "")) / 100, int(float(nums[i + 1].replace(",", "")))
+            except ValueError: break
+            if v: pairs.append((p, v))
     if not pairs:                                   # no marked prices: read as before (first two numbers)
         p = price_gbp(nums[0]) if nums else ""
         try: v = int(float(re.sub(r"[^\d.]", "", nums[1]))) if len(nums) > 1 else ""
@@ -73,7 +78,8 @@ def parse(t):
     pv = grab(r"Price\(s\) and volume\(s\)\s*(.*?)\s*(?:[a-h]\)\s*)?Aggregated", t)
     pv = re.sub(r"Price\(s\)(?: per share)?|Volume\(s\)|Partnership Shares", " ", pv, flags=re.I).strip()
     nums = re.findall(r"(?:£|GBP|US\$|\$|€)?\s*\d[\d,]*(?:\.\d+)?\s*(?:p\b|pence|GBp)?", pv)
-    price, vol = price_and_volume(nums)
+    heading = re.split(r"\d", pv, maxsplit=1)[0]
+    price, vol = price_and_volume(nums, bool(re.search(r"\(p\)|\(pence\)|pence|\bGBp\b|\bGBX\b", heading)))
     when = grab(r"Date of (?:the )?transactions?\s*:?\s*(.*?)\s*(?:[a-h]\)\s*)?Place", t)
     place = grab(r"Place of (?:the )?transactions?\s*:?\s*(.*?)\s*(?:This information is provided|END\b|-end-|Notes|For further|Name of (?:the )?officer|Contacts?:|$)", t)[:80]
     aim = "yes" if re.search(r"\bAIM\b|AIMX", place) else ("no" if re.search(r"XLON|Main Market", place, re.I) else "")
