@@ -3,7 +3,10 @@
 Usage: python3 scripts/rns_holdings.py 2026-12-14 2026-12-21
 Writes/updates data/rns/holdings.csv (one row per notice). Raw text is cached in
 data/rns/cache/ (git-ignored) so re-runs don't download again.
-Columns: published, issuer, isin, holder, shareholder, crossed_on, pct_now, pct_before, change, url
+Columns: published, issuer, isin, holder, shareholder, crossed_on, pct_now, pct_before, change, url, reason
+pct_now "0" = fell below 3%. pct_before "" = none given or below 3% (a new stake).
+reason "passive" = the notice says only "an event changing the breakdown of voting rights": the
+percentage moved because the company's share count changed, not because the holder traded.
 """
 import csv, json, re, sys, time, html, urllib.request, urllib.error
 from pathlib import Path
@@ -13,7 +16,7 @@ OUT = R / "data" / "rns" / "holdings.csv"
 CACHE = R / "data" / "rns" / "cache"
 API = "https://api.data.fca.org.uk/search?index=nsm-search"
 ART = "https://data.fca.org.uk/artefacts/"
-FIELDS = ["published", "issuer", "isin", "holder", "shareholder", "crossed_on", "pct_now", "pct_before", "change", "url"]
+FIELDS = ["published", "issuer", "isin", "holder", "shareholder", "crossed_on", "pct_now", "pct_before", "change", "url", "reason"]
 HEAD = {"Content-Type": "application/json", "User-Agent": "smart-money-backtest research script"}
 
 def search(day_from, day_to, type_code="HOL"):
@@ -58,11 +61,14 @@ def parse(t):
     isin = grab(r"\b(GB[0-9A-Z]{10}|JE[0-9A-Z]{10}|GG[0-9A-Z]{10}|IE[0-9A-Z]{10}|IM[0-9A-Z]{10}|VG[0-9A-Z]{10}|KY[0-9A-Z]{10})\b", t)
     crossed = grab(r"5\. Date on which the threshold was crossed or reached\s*v?i*\s*:?\s*(.{6,20}?)\s*6\.", t)
     now = grab(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*" + num, t)
-    if not now and re.search(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*Below", t, re.I):
-        now = "0"  # fell below the 3% threshold
+    if not now and re.search(r"Resulting situation on the date on which threshold was crossed or reached\s*v?i*\s*(?:Below|<\s*3|less than 3)", t, re.I):
+        now = "0"  # fell below the 3% threshold (written "Below 3%", "<3.000%" or "less than 3%")
     # An empty "previous position" box is followed by "8. Notified details": don't read that 8 as 8%.
     before = grab(r"Position of previous notification \(if applicable\)\s*" + num + r"(?!\.?\s*Notified)", t)
-    return holder, share, isin, crossed, now, before
+    why = grab(r"Reason for (?:the )?notification\s*(.*?)\s*3\.\s*(?:Details|Full name)", t)[:400]
+    passive = bool(re.search(r"event changing the breakdown of voting rights", why, re.I)) and \
+        not re.search(r"acquisition or disposal", why, re.I)   # tick-box forms list every option: never passive
+    return holder, share, isin, crossed, now, before, ("passive" if passive else "")
 
 def main(day_from, day_to):
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -84,11 +90,11 @@ def main(day_from, day_to):
         url = ART + d["download_link"]
         if t is None:
             continue
-        holder, share, isin, crossed, now, before = parse(t)
+        holder, share, isin, crossed, now, before, reason = parse(t)
         chg = f"{float(now) - float(before):+.2f}" if now and before else ""
         have[url] = dict(published=d["publication_date"][:10], issuer=d["company"].strip(" ;"), isin=isin,
                          holder=holder[:120], shareholder=share[:120], crossed_on=crossed, pct_now=now,
-                         pct_before=before, change=chg, url=url)
+                         pct_before=before, change=chg, url=url, reason=reason)
         new += 1
     rows = sorted(have.values(), key=lambda r: (r["published"], r["issuer"]))
     with OUT.open("w", newline="", encoding="utf-8") as f:

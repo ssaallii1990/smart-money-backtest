@@ -4,6 +4,7 @@
 set -u
 cd "$(dirname "$0")/.."
 today=$(TZ=Europe/London date +%F); from=$(date -d "$today -4 days" +%F)
+python3 -m pytest -q tests >/dev/null 2>&1 && echo "parser tests passed" || echo "WARNING: PARSER TESTS FAILED: a reader is misreading known notices; check before trusting tonight's numbers"
 python3 scripts/lse_lists.py --from-year 2020 || echo "LSE lists failed; using last copy if any"
 python3 scripts/rns_holdings.py "$from" "$today"
 python3 scripts/rns_directors.py "$from" "$today"

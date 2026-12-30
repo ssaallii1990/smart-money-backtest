@@ -39,7 +39,8 @@ def build():
     for h in load(R / "data" / "rns" / "holdings.csv"):
         now = fnum(h["pct_now"])
         if now is not None and h["holder"]:
-            hold[norm(h["issuer"])].append((h["published"], h["holder"].lower()[:60], now, fnum(h["pct_before"])))
+            before = now if h.get("reason") == "passive" else fnum(h["pct_before"])   # passive: not adding
+            hold[norm(h["issuer"])].append((h["published"], h["holder"].lower()[:60], now, before))
     for v in hold.values():
         v.sort(key=lambda x: x[0])
     dirs = defaultdict(list)

@@ -21,6 +21,18 @@ def f(s):
     try: return float(s)
     except (TypeError, ValueError): return None
 
+def link(r):
+    return f" ([notice]({r['url']}))" if r.get("url") else ""
+
+def doubt(d, aim):
+    """Sense checks on a director deal: reasons to open the notice before believing the number."""
+    p, v, n = f(d.get("price_gbp")), f(d.get("value_gbp")), f(d.get("volume"))
+    why = []
+    if p and p > 50 and d["isin"] in aim: why.append(f"£{p:,.2f} a share is high for AIM: pence read as pounds?")
+    if v and v >= 1_000_000: why.append("over £1m")
+    if n is not None and 0 < n < 10: why.append(f"only {n:g} shares: price and volume swapped?")
+    return why
+
 def main():
     ap = argparse.ArgumentParser()
     uk_today = dt.datetime.now(dt.timezone.utc).astimezone().date()
@@ -56,10 +68,11 @@ def main():
         n = master(h["holder"])
         if not n: continue
         now, bef = f(h["pct_now"]), f(h["pct_before"])
-        if now is None: continue
+        if now is None or h.get("reason") == "passive": continue   # share count changed, nobody traded
         move = "NEW stake" if bef is None else ("ADDING" if now > bef else ("CUTTING" if now < bef else "same"))
+        chk = " ⚠ check: stake over 100%?" if now > 100 else (" ⚠ check: moved over 25 points" if bef is not None and abs(now - bef) > 25 else "")
         mm.append(f"- **{n}** {move}: {h['issuer']} {'' if bef is None else f'{bef:g}% -> '}{now:g}%"
-                  f"{' (AIM)' if h['isin'] in aim else ''}")
+                  f"{' (AIM)' if h['isin'] in aim else ''}{chk}{link(h)}")
     L += [f"## Masters' stake changes ({len(mm)})", ""] + (mm or ["- none"]) + [""]
     # 2. directors buying (own money, £10k+), and clusters over the last 30 days
     since = (day - dt.timedelta(days=30)).isoformat()
@@ -73,18 +86,21 @@ def main():
         if d["action"] == "buy" and v and 10_000 <= v < 5_000_000:
             c = recent[norm(d["issuer"])]
             tag = f" — {len(c['buy'])} directors bought in 30 days" if len(c["buy"]) >= 2 and not c["sell"] else ""
-            db.append(f"- {d['issuer']}: {d['person'] or 'a director'} ({d['role'][:30]}) bought £{v:,.0f}{tag}")
-    ds = [f"- {d['issuer']}: {d['person'] or 'a director'} sold £{f(d['value_gbp']):,.0f}"
+            chk = "".join(f" ⚠ check: {w}" for w in doubt(d, aim))
+            db.append(f"- {d['issuer']}{' (AIM)' if d['isin'] in aim else ''}: {d['person'] or 'a director'} ({d['role'][:30]}) bought £{v:,.0f}{tag}{chk}{link(d)}")
+    ds = [f"- {d['issuer']}{' (AIM)' if d['isin'] in aim else ''}: {d['person'] or 'a director'} sold £{f(d['value_gbp']):,.0f}"
+          + "".join(f" ⚠ check: {w}" for w in doubt(d, aim)) + link(d)
           for d in dirs if d["action"] == "sell" and f(d["value_gbp"]) and f(d["value_gbp"]) >= 100_000]
     L += [f"## Directors buying £10k+ ({len(db)})", ""] + (db or ["- none"]) + [""]
     L += [f"## Directors selling £100k+ ({len(ds)})", ""] + (ds or ["- none"]) + [""]
     # 3. bid news
-    bn = [f"- {b['company']}: {b['type']} — {b['headline'][:90]}" for b in bids]
+    bn = [f"- {b['company']}: {b['type']} — {b['headline'][:90]}{link(b)}" for b in bids]
     L += [f"## Takeover news ({len(bn)})", ""] + (bn or ["- none"]) + [""]
     # 4. sitting ducks with news
     tw = sorted({h["issuer"] for h in hold + dirs if norm(h["issuer"]) in watch_rows})
     L += ["## Takeover-watch companies with notices", ""] + ([f"- {x}: {watch_rows[norm(x)]['patterns']}" for x in tw] or ["- none"])
-    L += ["", "Personal research, not investment advice."]
+    L += ["", "Each item links to the original notice. ⚠ marks a number that failed a sense check: open the notice before relying on it.",
+          "", "Personal research, not investment advice."]
     (R / "results" / f"daily-{day.isoformat()}.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
     # 5. private watch list: printed only
@@ -94,10 +110,13 @@ def main():
         since90 = (day - dt.timedelta(days=90)).isoformat()
         for tk in [t.strip().upper() for t in a.watch.split(",") if t.strip()]:
             c = norm(shares.get(tk, tk))
-            today_items = [f"{h['holder'][:35]} {h['pct_before'] or '?'}->{h['pct_now']}%" for h in hold if norm(h["issuer"]) == c]
-            today_items += [f"director {d['action']} £{f(d['value_gbp']) or 0:,.0f}" for d in dirs
+            today_items = [f"{h['holder'][:35]} {h['pct_before'] or '<3'}->{h['pct_now']}%"
+                           f"{' (passive: share count changed)' if h.get('reason') == 'passive' else ''}{link(h)}"
+                           for h in hold if norm(h["issuer"]) == c]
+            today_items += [f"director {d['action']} £{f(d['value_gbp']) or 0:,.0f}"
+                            + "".join(f" ⚠ check: {w}" for w in doubt(d, aim)) + link(d) for d in dirs
                             if norm(d["issuer"]) == c and d["action"] in ("buy", "sell")]
-            today_items += [f"BID NEWS: {b['headline'][:60]}" for b in bids if norm(b["company"]) == c]
+            today_items += [f"BID NEWS: {b['headline'][:60]}{link(b)}" for b in bids if norm(b["company"]) == c]
             if today_items:
                 print(f"- {tk}: " + "; ".join(today_items))
         print("- (holdings not listed had no notices)")

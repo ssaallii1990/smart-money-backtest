@@ -46,17 +46,19 @@ def price_and_volume(nums, pence_header=False):
     # A price must carry a currency mark (£, GBP, p, pence); its volume is the next plain number.
     # Plain numbers in between (line numbers, dates, a "total" column) are skipped.
     marked = lambda s: re.search(r"£|GBP|GBX|\$|€|\d\s*(?:p\b|pence|GBp)", s, re.I)
-    pairs, price = [], None
+    # Prices queue up, so "£1 £2 100 200" (all prices, then all volumes) pairs as (£1,100), (£2,200).
+    pairs, waiting = [], []
     for s in nums:
         if marked(s):
             price = price_gbp(s)
             if price == "":
                 return "", ""                       # not in pounds
-        elif price is not None:
+            waiting.append(price)
+        elif waiting:
             try: v = int(float(s.replace(",", "").strip()))
             except ValueError: v = 0
             if v:
-                pairs.append((price, v)); price = None
+                pairs.append((waiting.pop(0), v))
     if not pairs and pence_header:                  # unit only in the heading, e.g. "Price(s) (p)": price, volume, price, volume...
         for i in range(0, len(nums) - 1, 2):
             try: p, v = float(nums[i].replace(",", "")) / 100, int(float(nums[i + 1].replace(",", "")))
@@ -77,6 +79,10 @@ def parse(t):
     nature = grab(r"Nature of the transactions?\s*:?\s*(.*?)\s*(?:[a-h]\)\s*)?(?:Currency|Price)", t)
     pv = grab(r"Price\(s\) and volume\(s\)\s*(.*?)\s*(?:[a-h]\)\s*)?Aggregated", t)
     pv = re.sub(r"Price\(s\)(?: per share)?|Volume\(s\)|Partnership Shares", " ", pv, flags=re.I).strip()
+    # Drop dates ("15 Dec 2026", "15/12/2026") and line numbers ("1)", "2. ") so they aren't read as prices or volumes.
+    pv = re.sub(r"\b\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{4}\b", " ", pv, flags=re.I)
+    pv = re.sub(r"\b\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}\b", " ", pv)
+    pv = re.sub(r"(?<![\d.,])\d{1,2}[.)]\s", " ", pv)
     nums = re.findall(r"(?:£|GBP|US\$|\$|€)?\s*\d[\d,]*(?:\.\d+)?\s*(?:p\b|pence|GBp)?", pv)
     heading = re.split(r"\d", pv, maxsplit=1)[0]
     price, vol = price_and_volume(nums, bool(re.search(r"\(p\)|\(pence\)|pence|\bGBp\b|\bGBX\b", heading)))

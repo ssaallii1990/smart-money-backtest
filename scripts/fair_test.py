@@ -90,7 +90,7 @@ def ret(sym, day, hold):
 def buys(lo, hi):
     out = []
     for h in csv.DictReader((R / "data" / "rns" / "holdings.csv").open(encoding="utf-8")):
-        if not (lo <= h["published"] <= hi) or not h["pct_now"] or not h["holder"]:
+        if not (lo <= h["published"] <= hi) or not h["pct_now"] or not h["holder"] or h.get("reason") == "passive":
             continue
         now = float(h["pct_now"]); before = float(h["pct_before"]) if h["pct_before"] else None
         if (before is None and now > 0) or (before is not None and now > before):

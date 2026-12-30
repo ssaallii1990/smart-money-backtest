@@ -62,7 +62,7 @@ def score(asof, days, all_markets=False):
             continue
         m = who(h["holder"] + " " + h["shareholder"], ms)
         now, before = fnum(h["pct_now"]), fnum(h["pct_before"])
-        if not m or now is None or m[1] == "C":
+        if not m or now is None or m[1] == "C" or h.get("reason") == "passive":
             continue
         c = co[h["issuer"]]
         c["isin"] = c["isin"] or h["isin"]; c["last"] = max(c["last"], h["published"])
