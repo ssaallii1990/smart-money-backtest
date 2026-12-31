@@ -20,8 +20,11 @@ OTHER = r"BAYE|sharesave|employee|exercis|grant|award|vest|option|share incentiv
         r"to cover|satisfy|tax|no change in beneficial|matching|partnership|free shares|bonus|conversion|subscription for|nil cost|nil-cost|lapse"
 
 def action_of(nature):
-    n = nature.lower()
+    n = re.sub(r"\(?e\.g\.?[^)]*\)?", " ", nature.lower())     # form prompt "(e.g. whether acquisition or disposal)"
     if re.search(OTHER, n, re.I):
+        return "other"
+    # "Sale and purchase" at the same price is a move between the same person's accounts (e.g. into an ISA).
+    if re.search(r"purchase|acquisition|bought|\bbuy\b", n) and re.search(r"\bsales?\b|disposal|sold|sell", n):
         return "other"
     if re.search(r"purchase|acquisition|acquire|bought|buy", n):
         return "buy"
@@ -85,7 +88,12 @@ def parse(t):
     pv = re.sub(r"(?<![\d.,])\d{1,2}[.)]\s", " ", pv)
     nums = re.findall(r"(?:£|GBP|US\$|\$|€)?\s*\d[\d,]*(?:\.\d+)?\s*(?:p\b|pence|GBp)?", pv)
     heading = re.split(r"\d", pv, maxsplit=1)[0]
-    price, vol = price_and_volume(nums, bool(re.search(r"\(p\)|\(pence\)|pence|\bGBp\b|\bGBX\b", heading)))
+    # Prices in another currency (e.g. "CNY 6.60", "Currency: USD") are not pounds: leave the value blank.
+    FOREIGN = r"\b(?:CNY|RMB|HKD|USD|EUR|CAD|AUD|ZAR|SEK|NOK|DKK|CHF|JPY|SGD|NZD|ILS|INR)\b"
+    cur = grab(r"Currency\s*:?\s*(.{0,40})", t)
+    foreign = (re.search(FOREIGN, pv) and not re.search(r"£|GBP|GBX|pence|\d\s*p\b", pv)) or \
+              (re.search(FOREIGN, cur) and not re.search(r"GBP|GBX|£|pence|Pound", cur, re.I))
+    price, vol = ("", "") if foreign else price_and_volume(nums, bool(re.search(r"\(p\)|\(pence\)|pence|\bGBp\b|\bGBX\b", heading)))
     when = grab(r"Date of (?:the )?transactions?\s*:?\s*(.*?)\s*(?:[a-h]\)\s*)?Place", t)
     place = grab(r"Place of (?:the )?transactions?\s*:?\s*(.*?)\s*(?:This information is provided|END\b|-end-|Notes|For further|Name of (?:the )?officer|Contacts?:|$)", t)[:80]
     aim = "yes" if re.search(r"\bAIM\b|AIMX", place) else ("no" if re.search(r"XLON|Main Market", place, re.I) else "")

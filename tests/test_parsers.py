@@ -33,6 +33,12 @@ def test_directors():
 
 def test_same_owner_transfer_is_not_a_sale():
     assert rd.parse(text("dir_applied_nutrition_same_owner"))["action"] == "other"
+    # "Sale at 16.5p 463,343 / Purchase at 16.5p 463,343": same person, same day, same price (2026-12-30)
+    assert rd.parse(text("dir_ixico_sale_and_purchase"))["action"] == "other"
+
+def test_foreign_currency_is_not_pounds():
+    # Prices in Chinese yuan ("CNY 6.600"); was read as £1.3m (2026-12-30)
+    assert rd.parse(text("dir_mingyang_cny"))["value_gbp"] == ""
 
 # Stake notices: (fixture, pct_now, pct_before, reason)
 HOLDINGS = [
