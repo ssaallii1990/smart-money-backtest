@@ -1,4 +1,4 @@
-# Takeover study (2026-12-31)
+# Takeover study (2027-01-01)
 
 Every AIM company at every quarter-end from 2022-12-31 to 2025-12-31: 8,952 company-quarters. A bid (possible-offer statement or scheme) came within 12 months in 390 of them: **4.4%**, the base rate.
 
@@ -11,8 +11,8 @@ Every AIM company at every quarter-end from 2022-12-31 to 2025-12-31: 8,952 comp
 | master with 10%+ | 1,053 | 64 (6.1%) | 1.4x |
 | worth £50m-£250m | 2,277 | 137 (6.0%) | 1.4x |
 | holder with 10-25% | 3,376 | 202 (6.0%) | 1.4x |
+| directors buying, none selling | 3,086 | 184 (6.0%) | 1.4x |
 | 2+ holders adding in last year | 2,755 | 164 (6.0%) | 1.4x |
-| directors buying, none selling | 3,218 | 189 (5.9%) | 1.3x |
 | a holder rose to 10%+ in last year | 2,762 | 153 (5.5%) | 1.3x |
 | holder with 25%+ | 864 | 45 (5.2%) | 1.2x |
 | worth under £50m | 5,626 | 179 (3.2%) | 0.7x |
@@ -26,8 +26,8 @@ Strongest pairs (at least 40 company-quarters):
 | holder with 10-25% + master adding in last year | 702 | 88 (12.5%) | 2.9x |
 | 3+ holders of 10%+ + worth £50m-£250m | 203 | 25 (12.3%) | 2.8x |
 | master with 10%+ + worth over £250m | 125 | 15 (12.0%) | 2.8x |
+| master adding in last year + directors buying, none selling | 517 | 61 (11.8%) | 2.7x |
 | 3+ holders of 10%+ + master adding in last year | 164 | 19 (11.6%) | 2.7x |
-| master adding in last year + directors buying, none selling | 534 | 61 (11.4%) | 2.6x |
 | 3+ holders adding in last year + master adding in last year | 482 | 52 (10.8%) | 2.5x |
 | master with 10%+ + worth £50m-£250m | 306 | 33 (10.8%) | 2.5x |
 | 2+ holders adding in last year + master adding in last year | 839 | 85 (10.1%) | 2.3x |
