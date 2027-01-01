@@ -45,6 +45,7 @@ HOLDINGS = [
     ("hol_marwyn_octopus_below3", "0", "3.920000", ""),              # "<3.000%" = fell below 3%: a cut
     ("hol_marwyn_octopus_passive", "3.387200", "", "passive"),       # % rose only because shares were cancelled
     ("hol_marwyn_manager_to_zero", "0.000000", "18.926380", ""),
+    ("hol_corero_decimal_comma", "5.71", "6.13", ""),                # "5,71 %" was read as 5% (2026-12-31)
 ]
 
 def test_holdings():

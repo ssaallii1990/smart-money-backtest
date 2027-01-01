@@ -54,7 +54,7 @@ def grab(pat, t):
     return m.group(1).strip(" :") if m else ""
 
 def parse(t):
-    num = r"(\d{1,3}(?:\.\d+)?)"
+    num = r"(\d{1,3}(?:\.\d+|,\d+(?=\s*%))?)"     # "5,71 %" is a European decimal comma = 5.71%
     city = r"\s*(?:City (?:and country )?of registered office|Country of registered office|4\.)"
     holder = grab(r"3\. Details of person subject to the notification obligation\s*\w*\s*Name\s*:?\s*(.*?)" + city, t)
     share = grab(r"4\. (?:Full name of shareholder\(s\)|Details of the shareholder).*?Name\s*:?\s*(.*?)" + city, t)
@@ -65,6 +65,7 @@ def parse(t):
         now = "0"  # fell below the 3% threshold (written "Below 3%", "<3.000%" or "less than 3%")
     # An empty "previous position" box is followed by "8. Notified details": don't read that 8 as 8%.
     before = grab(r"Position of previous notification \(if applicable\)\s*" + num + r"(?!\.?\s*Notified)", t)
+    now, before = now.replace(",", "."), before.replace(",", ".")
     why = grab(r"Reason for (?:the )?notification\s*(.*?)\s*3\.\s*(?:Details|Full name)", t)[:400]
     passive = bool(re.search(r"event changing the breakdown of voting rights", why, re.I)) and \
         not re.search(r"acquisition or disposal", why, re.I)   # tick-box forms list every option: never passive
